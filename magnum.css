@@ -174,26 +174,26 @@
 .work__card { border-radius: 8px; rotate: -6deg; }
 
 /* UI Kit */
-.kit { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--gap); }
-.kit .tile { display: grid; grid-template-rows: auto 1fr; gap: 16px; padding: 20px; }
-.kit h3 { font-size: 16px; line-height: 1.4; font-weight: 600; }
-.kit__card { grid-column: span 2; }
-.kit__tags, .kit__icons { grid-column: span 3; }
-.kit__colors { grid-column: span 4; }
-.kit__card img { display: block; width: min(100%, 280px); height: auto; margin: auto; border-radius: 16px; transition: transform .5s var(--out); }
-.kit__colors ul { display: grid; grid-template-columns: 2fr 1.6fr 1.2fr 1fr 1fr; gap: 8px; }
-.kit__colors li { display: grid; align-content: end; min-width: 0; min-height: 140px; padding: 12px; border-radius: 14px; background: var(--c); color: var(--t, #fff); font-size: 14px; line-height: 1.35; }
-.kit__colors li span { font-size: 13px; }
-.kit__tags img { width: var(--w); max-width: 100%; height: auto; display: block; }
-.kit__tags > div { display: flex; flex-wrap: wrap; align-items: center; align-self: center; gap: 10px 12px; }
-.kit__icons > div { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px 8px; justify-items: center; padding: 12px 0; color: var(--accent); }
-.kit__icons .icon { width: 30px; height: 30px; stroke-width: 2; transition: transform .4s var(--out); }
+.uikit { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--gap); }
+.uikit .tile { display: grid; grid-template-rows: auto 1fr; gap: 16px; padding: 20px; }
+.uikit h3 { font-size: 16px; line-height: 1.4; font-weight: 600; }
+.uikit__card { grid-column: span 2; }
+.uikit__tags, .uikit__icons { grid-column: span 3; }
+.uikit__colors { grid-column: span 4; }
+.uikit__card img { display: block; width: min(100%, 280px); height: auto; margin: auto; border-radius: 16px; transition: transform .5s var(--out); }
+.uikit__colors ul { display: grid; grid-template-columns: 2fr 1.6fr 1.2fr 1fr 1fr; gap: 8px; }
+.uikit__colors li { display: grid; align-content: end; min-width: 0; min-height: 140px; padding: 12px; border-radius: 14px; background: var(--c); color: var(--t, #fff); font-size: 14px; line-height: 1.35; }
+.uikit__colors li span { font-size: 13px; }
+.uikit__tags img { width: var(--w); max-width: 100%; height: auto; display: block; }
+.uikit__tags > div { display: flex; flex-wrap: wrap; align-items: center; align-self: center; gap: 10px 12px; }
+.uikit__icons > div { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px 8px; justify-items: center; padding: 12px 0; color: var(--accent); }
+.uikit__icons .icon { width: 30px; height: 30px; stroke-width: 2; transition: transform .4s var(--out); }
 
 .magnum .gallery { --ph: clamp(250px, 26cqi, 350px); }
 
 @media (hover: hover) {
-  .kit__card:hover img { transform: scale(1.04) rotate(-2deg); }
-  .kit__icons .icon:hover { transform: translateY(-3px) scale(1.12); }
+  .uikit__card:hover img { transform: scale(1.04) rotate(-2deg); }
+  .uikit__icons .icon:hover { transform: translateY(-3px) scale(1.12); }
 }
 @media (prefers-reduced-motion: no-preference) {
   .app__page--scan.is-open .app__ray { animation: ray .75s ease-in-out infinite alternate; }
@@ -224,9 +224,9 @@
   .duel__phone { --dw: clamp(180px, (100dvh - 352px) * .44, 270px); }
   .trip { --tw: clamp(120px, (100dvh - 456px) / 2.2, 180px); grid-template-columns: repeat(5, 184px); overflow-x: auto; scroll-snap-type: x proximity; scroll-padding: 24px; }
   .trip li { scroll-snap-align: start; }
-  .kit__colors, .kit__icons { grid-column: 1 / -1; }
-  .kit__colors { order: -1; }
-  .kit__tags { grid-column: span 4; }
+  .uikit__colors, .uikit__icons { grid-column: 1 / -1; }
+  .uikit__colors { order: -1; }
+  .uikit__tags { grid-column: span 4; }
 }
 @container (max-width: 640px) {
   .magnum .cover__scene { margin-bottom: 0; }
@@ -237,11 +237,11 @@
   .duel__lists ol { align-content: start; }
   .duel__phone { --dw: 230px; }
   .duel__mid .seg button { padding: 0 12px; font-size: 14px; }
-  .kit { grid-template-columns: minmax(0, 1fr); }
-  .kit > .tile { grid-column: auto; }
-  .kit__colors ul { grid-template-columns: repeat(6, 1fr); }
-  .kit__colors li { grid-column: span 2; min-height: 96px; }
-  .kit__colors li:nth-child(-n+2) { grid-column: span 3; }
+  .uikit { grid-template-columns: minmax(0, 1fr); }
+  .uikit > .tile { grid-column: auto; }
+  .uikit__colors ul { grid-template-columns: repeat(6, 1fr); }
+  .uikit__colors li { grid-column: span 2; min-height: 96px; }
+  .uikit__colors li:nth-child(-n+2) { grid-column: span 3; }
 }
 /* Этапы на телефоне: картинка слева, текст справа */
 @media (max-width: 640px) {
