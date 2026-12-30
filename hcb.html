@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>HCB Business – Александра Сердцова</title>
+<meta name="description" content="Кейс HCB Business: мобильный банк для бизнеса. Редизайн, единая регистрация и главный экран для мерчантов.">
+<meta name="theme-color" content="#07090d">
+<link rel="icon" href="img/cat.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="case.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-drag" viewBox="0 0 24 24"><path d="m9 7-5 5 5 5M15 7l5 5-5 5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><path d="M15 8h.01M6 4h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM4 16l4.5-4.5 5 5M13 16l2.5-2.5L20 18"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M5 20v-7M12 20V4M19 20V9"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M17 7 7 17M8 7h9v9"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M3 12h1m8-9v1m8 8h1M5.6 5.6l.7.7m12.1-.7-.7.7M9 16a5 5 0 1 1 6 0 3.5 3.5 0 0 0-1 3 2 2 0 0 1-4 0 3.5 3.5 0 0 0-1-3M9.7 17h4.6"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><path d="M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M21 21l-6-6"/></symbol>
+  <symbol id="i-components" viewBox="0 0 24 24"><path d="m3 12 3 3 3-3-3-3-3 3M15 12l3 3 3-3-3-3-3 3M9 6l3 3 3-3-3-3-3 3M9 18l3 3 3-3-3-3-3 3"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M5 7a4 4 0 1 0 8 0 4 4 0 1 0-8 0M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2M16 3.13a4 4 0 0 1 0 7.75M21 21v-2a4 4 0 0 0-3-3.85"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3h.4a7.5 7.5 0 0 0 7.9 12.4A9 9 0 1 1 12 3z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><path d="M8 12a4 4 0 1 0 8 0 4 4 0 1 0-8 0M3 12h1m8-9v1m8 8h1m-9 8v1M5.6 5.6l.7.7m12.1-.7-.7.7m0 11.4.7.7m-12.1-.7-.7.7"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 7l9 6 9-6"/></symbol>
+  <symbol id="i-telegram" viewBox="0 0 24 24"><path d="m15 10-4 4 6 6 4-16-18 7 4 2 2 6 3-4"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 1 0-4 0M3 7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3v4a1 1 0 0 0 1 1h4M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2zM9 13h6M9 17h6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M18 13l-6 6-6-6"/></symbol>
+  <symbol id="i-cards" viewBox="0 0 24 24"><path d="M5 4h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zM15 4h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zM5 14h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1zM15 14h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1z"/></symbol>
+  <symbol id="i-smile" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0M9 10h.01M15 10h.01M9.5 15a3.5 3.5 0 0 0 5 0"/></symbol>
+  <symbol id="i-person" viewBox="0 0 24 24"><path d="M8 7a4 4 0 1 0 8 0 4 4 0 0 0-8 0M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+</svg>
+
+<div class="backdrop" aria-hidden="true"><canvas data-waves="page"></canvas></div>
+
+<div class="window">
+
+  <aside class="sidebar" id="sidebar" aria-label="Меню">
+    <div class="sidebar__top">
+      <a class="me" href="index.html"><img src="img/avatar.webp" width="44" height="44" alt=""><span>Александра Сердцова<small>Алматы, Казахстан</small></span></a>
+      <nav class="menu" aria-label="Разделы">
+        <p class="menu__label">Контент</p>
+        <a href="index.html#top"><svg class="icon"><use href="#i-smile"/></svg><span>Хэллоооу</span></a>
+        <a class="is-here" href="index.html#projects"><svg class="icon"><use href="#i-cards"/></svg><span>Проекты</span></a>
+        <a href="index.html#about"><svg class="icon"><use href="#i-person"/></svg><span>Обо мне</span></a>
+      </nav>
+      <nav class="menu" aria-label="Разделы проекта">
+        <p class="menu__label">HCB Business</p>
+        <a href="#top"><svg class="icon"><use href="#i-file"/></svg><span>Обзор</span></a>
+        <a href="#role"><svg class="icon"><use href="#i-users"/></svg><span>Мой вклад</span></a>
+        <a href="#redesign"><svg class="icon"><use href="#i-components"/></svg><span>Редизайн</span></a>
+        <a href="#theme"><svg class="icon"><use href="#i-moon"/></svg><span>Тема</span></a>
+        <a href="#tasks"><svg class="icon"><use href="#i-bulb"/></svg><span>Две задачи</span></a>
+        <a href="#results"><svg class="icon"><use href="#i-chart"/></svg><span>Итоги 2026</span></a>
+        <a href="#visual"><svg class="icon"><use href="#i-image"/></svg><span>Баннеры</span></a>
+        <i class="menu__mark" aria-hidden="true"></i>
+      </nav>
+    </div>
+    <div class="sidebar__bottom">
+    <div class="switches switches--menu">
+      <button type="button" class="switch" role="switch" aria-checked="false" aria-label="Английский язык" data-switch="lang" data-soon="Английская версия скоро появится">
+        <span class="switch__off">RU</span><span class="switch__on">EN</span><i class="switch__knob"></i>
+      </button>
+      <button type="button" class="switch" role="switch" aria-checked="false" aria-label="Светлая тема" data-switch="theme" data-soon="Светлая тема скоро появится">
+        <svg class="icon switch__off"><use href="#i-moon"/></svg><svg class="icon switch__on"><use href="#i-sun"/></svg><i class="switch__knob"></i>
+      </button>
+    </div>
+    <div class="contacts">
+      <a href="mailto:serdtsova.98@gmail.com" class="pill pill--email" data-link="email"><svg class="icon"><use href="#i-mail"/></svg><span>Почта</span></a>
+      <a href="https://t.me/serdtsova" target="_blank" rel="noopener" class="pill pill--telegram" data-link="telegram"><svg class="icon"><use href="#i-telegram"/></svg><span>Telegram</span></a>
+      <a href="https://www.linkedin.com/in/serdtsovaalex/" target="_blank" rel="noopener" class="pill pill--linkedin" data-link="linkedin"><svg class="icon"><use href="#i-linkedin"/></svg><span>LinkedIn</span></a>
+      <button type="button" class="pill pill--resume" data-link="resume"><svg class="icon"><use href="#i-file"/></svg><span>Резюме</span></button>
+    </div>
+    </div>
+  </aside>
+  <div class="scrim" data-close-menu></div>
+
+  <header class="topbar">
+    <a class="topbar__who" href="index.html"><img src="img/avatar.webp" width="40" height="40" alt=""><span>Александра Сердцова</span></a>
+    <div class="switches">
+      <button type="button" class="switch" role="switch" aria-checked="false" aria-label="Английский язык" data-switch="lang" data-soon="Английская версия скоро появится">
+        <span class="switch__off">RU</span><span class="switch__on">EN</span><i class="switch__knob"></i>
+      </button>
+      <button type="button" class="switch" role="switch" aria-checked="false" aria-label="Светлая тема" data-switch="theme" data-soon="Светлая тема скоро появится">
+        <svg class="icon switch__off"><use href="#i-moon"/></svg><svg class="icon switch__on"><use href="#i-sun"/></svg><i class="switch__knob"></i>
+      </button>
+    </div>
+    <button type="button" class="cat" aria-label="Погладить котика">
+      <span class="cat__in" aria-hidden="true"><span class="cat__body">
+        <img src="img/cat-body.webp" width="236" height="232" alt="">
+        <svg viewBox="0 0 236 232"><g class="cat__look"><g class="cat__eyes"><ellipse cx="83.5" cy="130" rx="15.5" ry="30"/><ellipse cx="139.5" cy="130" rx="16" ry="30"/></g><path class="cat__joy" d="M66 138q17.5-26 35 0M122 138q17.5-26 35 0"/></g></svg>
+      </span></span>
+      <span class="cat__say" role="status"></span>
+    </button>
+    <button type="button" class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="sidebar">
+      <svg class="icon burger__open"><use href="#i-menu"/></svg><svg class="icon burger__close"><use href="#i-close"/></svg>
+    </button>
+  </header>
+
+  <main class="content" id="content" tabindex="-1">
+    <div class="content__inner case" id="top">
+
+      <section class="cover" aria-labelledby="hello">
+        <a class="pill cover__back" href="index.html#projects"><svg class="icon"><use href="#i-back"/></svg><span>Все проекты</span></a>
+        <div class="cover__text">
+          <h1 id="hello">HCB Business</h1>
+          <p class="cover__lead">Мобильный банк для предпринимателей: счета, платежи, налоги и&nbsp;продажи в&nbsp;одном приложении</p>
+          <dl class="cover__meta">
+            <div><dt>Роль</dt><dd>Продуктовый дизайнер</dd></div>
+            <div><dt>Период</dt><dd>2023–2026</dd></div>
+            <div><dt>Компания</dt><dd>Home Credit Bank, Казахстан</dd></div>
+          </dl>
+        </div>
+        <div class="cover__scene" aria-hidden="true">
+          <img class="phone" style="--l:4%;--t:12%;--w:49%" src="img/hcb/phone-start.webp" alt="">
+          <img class="phone" style="--l:43%;--t:3%;--w:52%" src="img/hcb/phone-home.webp" alt="">
+          <img class="float" style="--l:-5%;--t:46%;--w:21%;--r:-8deg;--n:0" src="img/hcb/app.webp" alt="">
+          <img class="float" style="--l:82%;--t:2%;--w:23%;--r:-8deg;--n:1" src="img/hcb/switch.webp" alt="">
+          <img class="float" style="--l:86%;--t:52%;--w:18%;--r:6deg;--n:2" src="img/hcb/user.webp" alt="">
+        </div>
+      </section>
+
+      <ul class="stats" aria-label="Главные результаты">
+        <li class="tile"><b class="num"><s>62%</s><i aria-hidden="true">→</i><span data-count="85" data-from="62" data-after="%">85%</span></b><p>конверсия в&nbsp;регистрацию, 2025 → 2026</p></li>
+        <li class="tile"><b class="num"><span data-count="40" data-before="−" data-after="%">−40%</span></b><p>обращений в&nbsp;поддержку после редизайна</p></li>
+        <li class="tile"><b class="num"><span data-count="4.9" data-from="1">4,9</span></b><p>оценка в&nbsp;App Store и&nbsp;Google Play</p></li>
+      </ul>
+
+      <section class="duo" id="product" aria-labelledby="product-title">
+        <div class="head"><h2 id="product-title">Ваш бизнес в&nbsp;приложении</h2></div>
+        <div class="duo__text show">
+          <p>HCB Business&nbsp;– цифровой банк для ИП&nbsp;и&nbsp;ТОО. Здесь онлайн открывают счёт, платят контрагентам, налоги и&nbsp;зарплаты, переводят деньги за&nbsp;рубеж, ведут бухгалтерию и&nbsp;принимают оплату от&nbsp;клиентов.</p>
+          <ul class="facts" aria-label="Портрет директора компании">
+            <li><b>39 лет</b><span>средний возраст директора</span></li>
+            <li><b>43%</b><span>миллениалы</span></li>
+            <li><b>27%</b><span>зумеры</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="role" aria-labelledby="role-title">
+        <div class="head">
+          <h2 id="role-title">Мой вклад</h2>
+          <p class="sub">От&nbsp;исследования и&nbsp;прототипа до&nbsp;передачи в&nbsp;разработку и&nbsp;релиза</p>
+        </div>
+        <div class="bento">
+          <article class="tile work" style="--w:100px"><span class="chip">Платежи</span><div><h3>Операции и&nbsp;переводы</h3><p>Раздел «Операции», история, перевод по&nbsp;реквизитам и&nbsp;экран успеха</p></div><img src="img/case/3d-money-transfer.webp" alt=""></article>
+          <article class="tile work" style="--w:112px"><span class="chip">Счета</span><div><h3>Счёт и&nbsp;выписка</h3><p>Баланс, действия и&nbsp;движение денег на&nbsp;одном экране</p></div><img src="img/case/3d-hcb-statement.webp" alt=""></article>
+          <article class="tile work" style="--w:68px"><span class="chip">Настройки</span><div><h3>Профиль</h3><p>Данные компании и&nbsp;настройки</p></div><img src="img/case/3d-user.webp" alt=""></article>
+          <article class="tile work" style="--w:70px"><span class="chip">Единый стиль</span><div><h3>Краевые состояния</h3><p>Общий дизайн для нестандартных ситуаций</p></div><img src="img/case/3d-attention.webp" alt=""></article>
+          <article class="tile work" style="--w:60px"><span class="chip">Первый экран</span><div><h3>Вход и&nbsp;главный экран</h3><p>Проектировали вместе с&nbsp;командой</p></div><img src="img/case/3d-phone.webp" alt=""></article>
+          <article class="tile work" style="--w:78px"><span class="chip">Развитие</span><div><h3>Поддержка приложения</h3><p>Разработка новых фичей и&nbsp;саппорт в&nbsp;других командах</p></div><img src="img/case/3d-headphones.webp" alt=""></article>
+        </div>
+        <div class="path show">
+          <div class="tile path__was">
+            <p class="path__label">Сначала три команды</p>
+            <ul>
+              <li><img src="img/case/3d-wallet.webp" alt=""><b>Payments</b><span>Платежи и&nbsp;переводы</span></li>
+              <li><img src="img/case/3d-globe.webp" alt=""><b>ВЭД</b><span>Валютные операции</span></li>
+              <li><img src="img/case/3d-keys.webp" alt=""><b>Онбординг</b><span>Первые шаги клиента</span></li>
+            </ul>
+          </div>
+          <span class="path__arrow" aria-hidden="true"><svg class="icon"><use href="#i-next"/></svg></span>
+          <div class="tile path__now">
+            <p class="path__label">Сейчас</p>
+            <h3>Core</h3>
+            <p>Вход, регистрация, главный экран, профиль и&nbsp;настройки</p>
+            <img src="img/case/3d-app.webp" alt="">
+          </div>
+        </div>
+      </section>
+
+      <section id="redesign" aria-labelledby="redesign-title">
+        <div class="head">
+          <h2 id="redesign-title">Редизайн экранов</h2>
+          <p class="sub sub--wide">Операции и&nbsp;их&nbsp;история, перевод по&nbsp;реквизитам, экран успеха и&nbsp;детали операции. Каждый экран собран заново и&nbsp;приведён к&nbsp;единой системе</p>
+        </div>
+        <div class="redo">
+          <div class="redo__stage show">
+            <div class="device compare" style="--x:50%">
+              <img class="compare__after" src="img/case/ops-after.webp" width="780" height="1688" alt="Раздел «Операции» после редизайна">
+              <img class="compare__before" src="img/case/ops-before.webp" width="780" height="1688" alt="Раздел «Операции» до&nbsp;редизайна">
+              <i class="compare__line" aria-hidden="true"></i><i class="compare__grip" aria-hidden="true"><svg class="icon"><use href="#i-drag"/></svg></i>
+              <input type="range" min="0" max="100" value="50" aria-label="Граница между «было» и&nbsp;«стало»">
+            </div>
+            <span class="chip redo__was">Было</span><span class="chip redo__now">Стало</span>
+          </div>
+          <div class="redo__list show">
+            <div class="redo__mine"><span class="chip">Мой редизайн пяти разделов</span></div>
+            <button type="button" class="redo__item" aria-pressed="true" data-shot="ops" data-name="Раздел «Операции»"><b>Операции</b><span class="more"><span>Подписание и&nbsp;черновики видны сразу, со&nbsp;счётчиками. Под каждым действием есть пояснение, что оно делает</span></span></button>
+            <button type="button" class="redo__item" aria-pressed="false" data-shot="hist" data-name="История операций"><b>История операций</b><span class="more"><span>Была отдельным экраном, стала соседней вкладкой. Период и&nbsp;статус выбираются над списком</span></span></button>
+            <button type="button" class="redo__item" aria-pressed="false" data-shot="x" data-name="Перевод по&nbsp;реквизитам"><b>Перевод по&nbsp;реквизитам</b><span class="more"><span>Реквизиты получателя заполняются прямо в&nbsp;форме, без перехода на&nbsp;отдельный шаг</span></span></button>
+            <button type="button" class="redo__item" aria-pressed="false" data-shot="ok" data-name="Экран успеха"><b>Экран успеха</b><span class="more"><span>Добавили сумму комиссии и&nbsp;кнопку «Повторить»: платёж тому же&nbsp;получателю начинается отсюда</span></span></button>
+            <button type="button" class="redo__item" aria-pressed="false" data-shot="pay" data-name="Детали операции"><b>Детали операции</b><span class="more"><span>Статус переехал в&nbsp;заголовок и&nbsp;читается первым. Реквизиты собраны в&nbsp;один блок</span></span></button>
+          </div>
+        <ul class="stats stats--four" aria-label="Результаты редизайна и&nbsp;исследования">
+          <li class="tile"><b class="num"><span data-count="40" data-before="−" data-after="%">−40%</span></b><p>обращений в&nbsp;поддержку</p></li>
+          <li class="tile"><b class="num"><span data-count="22" data-before="−" data-after="%">−22%</span></b><p>ошибок при выполнении операций</p></li>
+          <li class="tile"><b class="num"><span data-count="35">35</span></b><p>исследований провела команда</p></li>
+          <li class="tile"><b class="num"><span data-count="874">874</span></b><p>респондента ответили на&nbsp;вопросы</p></li>
+        </ul>
+        </div>
+      </section>
+
+      <section id="theme" aria-labelledby="theme-title">
+        <div class="head">
+          <h2 id="theme-title">Светлая и&nbsp;тёмная тема</h2>
+          <p class="sub sub--wide">Цвета заданы дизайн-токенами в&nbsp;Figma и&nbsp;в&nbsp;коде, поэтому тема меняется сразу во&nbsp;всём приложении. Попробуйте сами</p>
+        </div>
+        <div class="themes show" data-mode="light">
+          <div class="themes__layer themes__layer--light">
+            <img class="device" src="img/case/menu-light.webp" alt="Раздел «Операции» в&nbsp;светлой теме"><img class="device" src="img/case/acc-light.webp" alt="Детали счёта в&nbsp;светлой теме"><img class="device" src="img/case/done-light.webp" alt="Перевод в&nbsp;обработке в&nbsp;светлой теме">
+          </div>
+          <div class="themes__layer themes__layer--dark" aria-hidden="true">
+            <img class="device" src="img/case/menu-dark.webp" alt=""><img class="device" src="img/case/acc-dark.webp" alt=""><img class="device" src="img/case/done-dark.webp" alt="">
+          </div>
+          <button type="button" class="switch themes__switch" role="switch" aria-checked="true" aria-label="Светлая тема приложения">
+            <svg class="icon switch__off"><use href="#i-moon"/></svg><svg class="icon switch__on"><use href="#i-sun"/></svg><i class="switch__knob"></i>
+          </button>
+        </div>
+      </section>
+
+      <section id="tasks" aria-labelledby="tasks-title">
+        <div class="head">
+          <h2 id="tasks-title">Две задачи для мерчантов</h2>
+          <p class="sub sub--wide">Показываю их&nbsp;как пример своей работы. Мерчанты&nbsp;– целевые клиенты бизнес-банка: они принимают оплату от&nbsp;покупателей</p>
+        </div>
+        <div class="stories">
+          <article class="tile story show">
+            <div class="story__text">
+              <span class="chip">2 подписи вместо 3</span>
+              <h3>Единый флоу регистрации ИП&nbsp;+&nbsp;Кабинет продаж</h3>
+              <dl>
+                <div><dt>Проблема</dt><dd>Чтобы начать продавать, предприниматель сначала открывал счёт, а&nbsp;потом отдельно подключал кабинет продаж</dd></div>
+                <div><dt>Решение</dt><dd>Собрали единую регистрацию: от&nbsp;счёта до&nbsp;первой торговой точки за&nbsp;один заход</dd></div>
+                <div><dt>Результат</dt><dd>2 подписи по&nbsp;SMS вместо 3. Упростили заполнение данных и&nbsp;убрали лишнее действие</dd></div>
+              </dl>
+            </div>
+            <div class="scheme graph" role="img" aria-label="Схема. Было: сначала открытие счёта, потом главный экран, оттуда отдельное подключение кабинета продаж, и&nbsp;только после этого можно продавать, 3 подписи по&nbsp;SMS. Стало: одна единая регистрация, и&nbsp;сразу можно продавать, 2 подписи по&nbsp;SMS">
+              <div class="net">
+                <div class="net__head"><small>Было</small><span>3 подписи по&nbsp;SMS</span></div>
+                <div class="net__row">
+                  <span class="node" data-tag="Сначала">Открытие счёта</span>
+                  <span class="node">Главный экран</span>
+                  <span class="node" data-tag="Потом отдельно">Подключение кабинета</span>
+                  <span class="node node--end">Можно продавать</span>
+                </div>
+              </div>
+              <div class="net net--now">
+                <div class="net__head"><small>Стало</small><span>2 подписи по&nbsp;SMS</span></div>
+                <div class="net__row">
+                  <span class="node" data-tag="За один заход">Единая регистрация</span>
+                  <span class="node node--end">Можно продавать</span>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="tile story show">
+            <div class="story__text">
+              <span class="chip">Быстрые действия</span>
+              <h3>Главный экран для мерчантов</h3>
+              <dl>
+                <div><dt>Проблема</dt><dd>Я&nbsp;провела 7 глубинных интервью с&nbsp;мерчантами. По&nbsp;выводам стало понятно: им&nbsp;хочется быстрее выполнять регулярные операции</dd></div>
+                <div><dt>Решение</dt><dd><ul class="points"><li>«Приём оплаты» стал первым быстрым действием: рассрочка, межбанковский QR или счёт на&nbsp;оплату</li><li>Виджет «Кабинет продаж» показывает сумму и&nbsp;число продаж за&nbsp;сегодня и&nbsp;динамику за&nbsp;месяц</li></ul></dd></div>
+                <div><dt>Статус</dt><dd>Дизайн готов, релиз ожидается</dd></div>
+              </dl>
+            </div>
+            <div class="scheme live">
+              <div class="live__pair">
+              <div class="live__side">
+                <div class="live__phone">
+                  <div class="device live__device">
+                    <div class="live__scroll live__scroll--was" tabindex="0" aria-label="Главный экран раньше, листается вниз">
+                      <img src="img/case/m-body-was.webp" width="780" height="2460" alt="Прежний главный экран: в&nbsp;быстрых действиях выписка, депозит, реквизиты и&nbsp;налоги, а&nbsp;виджет «Кабинет продаж» внизу, под тарифом">
+                    </div>
+                    <img class="live__head" src="img/case/m-head.webp" alt="">
+                    <img class="live__tabs" src="img/case/m-tabs-was.webp" alt="">
+                  </div>
+                </div>
+                <p class="live__hint">Было</p>
+              </div>
+              <div class="live__side">
+              <div class="live__phone live__phone--now" role="group" aria-label="Живой прототип нового главного экрана: его можно листать и&nbsp;нажимать">
+                <div class="device live__device">
+                  <div class="live__scroll live__scroll--now" tabindex="0" aria-label="Новый главный экран, листается вниз">
+                    <img src="img/case/m-body.webp" width="780" height="2104" alt="Главный экран: счета, быстрые действия с&nbsp;«Приёмом оплаты» на&nbsp;первом месте, виджет «Кабинет продаж» с&nbsp;суммой 1 590 500 ₸, тариф и&nbsp;курсы валют">
+                    <button type="button" class="live__spot" data-sheet="pay" aria-label="Приём оплаты" style="--l:16; --t:297; --w:88; --h:76"></button>
+                    <button type="button" class="live__spot" data-sheet="rates" aria-label="Курсы валют" style="--l:16; --t:860; --w:358; --h:174"></button>
+                  </div>
+                  <img class="live__head" src="img/case/m-head.webp" alt="">
+                  <img class="live__tabs" src="img/case/m-tabs.webp" alt="">
+                  <div class="live__dim"></div>
+                  <div class="live__sheet" data-name="pay" inert>
+                    <img src="img/case/m-pay.webp" width="780" height="564" alt="Выберите приём оплаты: рассрочка и&nbsp;кредит, межбанковский QR, счёт на&nbsp;оплату">
+                    <button type="button" class="live__spot" data-close aria-label="Закрыть" style="--l:338; --t:0; --w:52; --h:52"></button>
+                  </div>
+                  <div class="live__sheet" data-name="rates" inert>
+                    <img src="img/case/m-rates.webp" width="780" height="1234" alt="Курсы валют">
+                    <button type="button" class="live__spot" data-close aria-label="Закрыть" style="--l:332; --t:22; --w:52; --h:56"></button>
+                    <button type="button" class="live__spot" data-close aria-label="В конвертацию" style="--l:16; --t:495; --w:358; --h:72"></button>
+                  </div>
+                  <i class="live__tap" aria-hidden="true"></i>
+                </div>
+                <img class="live__sales" src="img/case/m-sales.webp" alt="" aria-hidden="true">
+              </div>
+              <p class="live__hint"><b>Стало:</b> листайте и&nbsp;нажимайте</p>
+              </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="results" aria-labelledby="results-title">
+        <div class="head">
+          <h2 id="results-title">Итоги 2026 года</h2>
+          <p class="sub">Общий результат команды Core</p>
+        </div>
+        <div class="year">
+          <figure class="tile chart show">
+            <figcaption><h3>Регистрацию завершают 85% вместо 62%</h3><p class="chart__key"><span><i></i>2025</span><span><i class="is-now"></i>2026</span></p></figcaption>
+            <div class="bars" aria-hidden="true">
+              <div><p><i style="--v:59"><b>59%</b></i><i class="is-now" style="--v:74"><b>74%</b></i></p><span>I кв.</span></div>
+              <div><p><i style="--v:54"><b>54%</b></i><i class="is-now" style="--v:85"><b>85%</b></i></p><span>II кв.</span></div>
+              <div><p><i style="--v:60"><b>60%</b></i><i class="is-now" style="--v:84"><b>84%</b></i></p><span>III кв.</span></div>
+              <div><p><i style="--v:75"><b>75%</b></i><i class="is-now" style="--v:89"><b>89%</b></i></p><span>IV кв.</span></div>
+            </div>
+            <table class="sr"><caption>Конверсия в&nbsp;регистрацию по&nbsp;кварталам</caption><tr><th>Квартал</th><th>2025</th><th>2026</th></tr><tr><td>I</td><td>59%</td><td>74%</td></tr><tr><td>II</td><td>54%</td><td>85%</td></tr><tr><td>III</td><td>60%</td><td>84%</td></tr><tr><td>IV</td><td>75%</td><td>89%</td></tr></table>
+          </figure>
+          <div class="tile year__side show"><b class="num"><span data-count="98" data-from="93" data-after="%">98%</span></b><p>счетов открывают онлайн, годом раньше было 93%</p></div>
+          <div class="tile year__side show"><b class="num"><span data-count="37" data-from="90" data-after=" сек">37 сек</span></b><p>заняло самое быстрое открытие счёта за&nbsp;год</p></div>
+        </div>
+      </section>
+
+      <section id="visual" aria-labelledby="visual-title">
+        <div class="ads">
+          <div class="ads__text">
+            <div class="head"><h2 id="visual-title">Баннеры, иконки и&nbsp;реклама</h2></div>
+            <p class="show">Рассказываю о&nbsp;возможностях банка так, чтобы предприниматель понял их&nbsp;с&nbsp;первого взгляда</p>
+            <ul class="ads__list show">
+              <li><b>Баннеры</b><span>для App Store и&nbsp;Google Play</span></li>
+              <li><b>Иконки</b><span>для интерфейса приложения</span></li>
+              <li><b>Рекламные материалы</b><span>для кампаний банка и&nbsp;стенды для мероприятий</span></li>
+            </ul>
+          </div>
+          <div class="ads__side">
+          <div class="gallery show" tabindex="0" role="group" aria-label="Баннеры, лента листается вбок">
+            <img class="promo" src="img/case/store-1.webp" alt="Баннер «Счёт за&nbsp;несколько минут» с&nbsp;предпринимательницей и&nbsp;телефоном">
+            <img class="promo" src="img/case/store-2.webp" alt="Баннер «Кабинет продаж» с&nbsp;экраном приложения">
+            <img class="promo" src="img/case/store-3.webp" alt="Баннер «Депозиты» с&nbsp;сейфом и&nbsp;монетами">
+            <img class="promo" src="img/case/store-4.webp" alt="Баннер «Бизнес-карта» с&nbsp;картой HCB Business">
+            <img class="promo" src="img/case/stand.webp" alt="Стенд для мероприятия: половина HCB Business в&nbsp;тёмном цвете, половина Home Credit Bank в&nbsp;красном">
+          </div>
+          </div>
+        </div>
+        <a class="next show" href="magnum.html">
+        <span class="next__text"><small>Следующий проект</small><b>Magnum Club</b></span>
+        <span class="next__go" aria-hidden="true"><svg class="icon"><use href="#i-next"/></svg><svg class="icon"><use href="#i-next"/></svg></span>
+      </a>
+      </section>
+
+
+    </div>
+  </main>
+</div>
+
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="waves.js"></script>
+<script src="script.js"></script>
+<script src="case.js"></script>
+</body>
+</html>

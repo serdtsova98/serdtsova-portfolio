@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Magnum Club – Александра Сердцова</title>
+<meta name="description" content="Кейс Magnum Club: редизайн приложения программы лояльности. Главный экран, скидки, купоны, прайсчекер и UI Kit.">
+<meta name="theme-color" content="#07090d">
+<link rel="icon" href="img/cat.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="case.css">
+<link rel="stylesheet" href="magnum.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="m-home" viewBox="0 0 24 24"><path d="M9 21V13.6C9 13.0399 9 12.7599 9.10899 12.546C9.20487 12.3578 9.35785 12.2049 9.54601 12.109C9.75992 12 10.0399 12 10.6 12H13.4C13.9601 12 14.2401 12 14.454 12.109C14.6422 12.2049 14.7951 12.3578 14.891 12.546C15 12.7599 15 13.0399 15 13.6V21M11.0177 2.764L4.23539 8.03912C3.78202 8.39175 3.55534 8.56806 3.39203 8.78886C3.24737 8.98444 3.1396 9.20478 3.07403 9.43905C3 9.70352 3 9.9907 3 10.5651V17.8C3 18.9201 3 19.4801 3.21799 19.908C3.40973 20.2843 3.71569 20.5903 4.09202 20.782C4.51984 21 5.07989 21 6.2 21H17.8C18.9201 21 19.4802 21 19.908 20.782C20.2843 20.5903 20.5903 20.2843 20.782 19.908C21 19.4801 21 18.9201 21 17.8V10.5651C21 9.9907 21 9.70352 20.926 9.43905C20.8604 9.20478 20.7526 8.98444 20.608 8.78886C20.4447 8.56806 20.218 8.39175 19.7646 8.03913L12.9823 2.764C12.631 2.49075 12.4553 2.35412 12.2613 2.3016C12.0902 2.25526 11.9098 2.25526 11.7387 2.3016C11.5447 2.35412 11.369 2.49075 11.0177 2.764Z"/></symbol>
+  <symbol id="m-tag" viewBox="0 0 24 24"><path d="M8 8H8.01M2 5.2L2 9.67451C2 10.1637 2 10.4083 2.05526 10.6385C2.10425 10.8425 2.18506 11.0376 2.29472 11.2166C2.4184 11.4184 2.59135 11.5914 2.93726 11.9373L10.6059 19.6059C11.7939 20.7939 12.388 21.388 13.0729 21.6105C13.6755 21.8063 14.3245 21.8063 14.927 21.6105C15.612 21.388 16.2061 20.7939 17.3941 19.6059L19.6059 17.3941C20.7939 16.2061 21.388 15.612 21.6105 14.927C21.8063 14.3245 21.8063 13.6755 21.6105 13.0729C21.388 12.388 20.7939 11.7939 19.6059 10.6059L11.9373 2.93726C11.5914 2.59135 11.4184 2.4184 11.2166 2.29472C11.0376 2.18506 10.8425 2.10425 10.6385 2.05526C10.4083 2 10.1637 2 9.67452 2L5.2 2C4.0799 2 3.51984 2 3.09202 2.21799C2.7157 2.40973 2.40973 2.71569 2.21799 3.09202C2 3.51984 2 4.07989 2 5.2ZM8.5 8C8.5 8.27614 8.27614 8.5 8 8.5C7.72386 8.5 7.5 8.27614 7.5 8C7.5 7.72386 7.72386 7.5 8 7.5C8.27614 7.5 8.5 7.72386 8.5 8Z"/></symbol>
+  <symbol id="m-sale" viewBox="0 0 24 24"><path d="M9 9H9.01M15 15H15.01M16 8L8 16M7.33377 3.8187C8.1376 3.75455 8.90071 3.43846 9.51447 2.91542C10.9467 1.69486 13.0533 1.69486 14.4855 2.91542C15.0993 3.43846 15.8624 3.75455 16.6662 3.8187C18.5421 3.96839 20.0316 5.45794 20.1813 7.33377C20.2455 8.1376 20.5615 8.90071 21.0846 9.51447C22.3051 10.9467 22.3051 13.0533 21.0846 14.4855C20.5615 15.0993 20.2455 15.8624 20.1813 16.6662C20.0316 18.5421 18.5421 20.0316 16.6662 20.1813C15.8624 20.2455 15.0993 20.5615 14.4855 21.0846C13.0533 22.3051 10.9467 22.3051 9.51447 21.0846C8.90071 20.5615 8.1376 20.2455 7.33377 20.1813C5.45794 20.0316 3.96839 18.5421 3.8187 16.6662C3.75455 15.8624 3.43846 15.0993 2.91542 14.4855C1.69486 13.0533 1.69486 10.9467 2.91542 9.51447C3.43846 8.90071 3.75455 8.1376 3.8187 7.33377C3.96839 5.45794 5.45794 3.96839 7.33377 3.8187ZM9.5 9C9.5 9.27614 9.27614 9.5 9 9.5C8.72386 9.5 8.5 9.27614 8.5 9C8.5 8.72386 8.72386 8.5 9 8.5C9.27614 8.5 9.5 8.72386 9.5 9ZM15.5 15C15.5 15.2761 15.2761 15.5 15 15.5C14.7239 15.5 14.5 15.2761 14.5 15C14.5 14.7239 14.7239 14.5 15 14.5C15.2761 14.5 15.5 14.7239 15.5 15Z"/></symbol>
+  <symbol id="m-user" viewBox="0 0 24 24"><path d="M4.21597 18.906C6.01077 16.5306 8.8299 15 12 15C15.17 15 17.9892 16.5306 19.784 18.906C20.1703 19.4172 20.3634 19.6728 20.3571 20.0183C20.3522 20.2852 20.1846 20.6219 19.9746 20.7867C19.7028 21 19.3261 21 18.5727 21H5.4272C4.67384 21 4.29716 21 4.02534 20.7867C3.81533 20.6219 3.64773 20.2852 3.64285 20.0183C3.63653 19.6728 3.82968 19.4172 4.21597 18.906ZM16.5 7.5C16.5 9.98528 14.4853 12 12 12C9.51469 12 7.49997 9.98528 7.49997 7.5C7.49997 5.01472 9.51469 3 12 3C14.4853 3 16.5 5.01472 16.5 7.5Z"/></symbol>
+  <symbol id="m-ticket" viewBox="0 0 24 24"><path d="M16 8V7M16 12.5V11.5M16 17V16M17.2 20H6.8C5.11984 20 4.27976 20 3.63803 19.673C3.07354 19.3854 2.6146 18.9265 2.32698 18.362C2 17.7202 2 16.8802 2 15.2V8.8C2 7.11984 2 6.27976 2.32698 5.63803C2.6146 5.07354 3.07354 4.6146 3.63803 4.32698C4.27976 4 5.11984 4 6.8 4H17.2C18.8802 4 19.7202 4 20.362 4.32698C20.9265 4.6146 21.3854 5.07354 21.673 5.63803C22 6.27976 22 7.11984 22 8.8V15.2C22 16.8802 22 17.7202 21.673 18.362C21.3854 18.9265 20.9265 19.3854 20.362 19.673C19.7202 20 18.8802 20 17.2 20Z"/></symbol>
+  <symbol id="m-cart" viewBox="0 0 24 24"><path d="M2 2H3.30616C3.55218 2 3.67519 2 3.77418 2.04524C3.86142 2.08511 3.93535 2.14922 3.98715 2.22995C4.04593 2.32154 4.06333 2.44332 4.09812 2.68686L4.57143 6M4.57143 6L5.62332 13.7314C5.75681 14.7125 5.82355 15.2031 6.0581 15.5723C6.26478 15.8977 6.56108 16.1564 6.91135 16.3174C7.30886 16.5 7.80394 16.5 8.79411 16.5H17.352C18.2945 16.5 18.7658 16.5 19.151 16.3304C19.4905 16.1809 19.7818 15.9398 19.9923 15.6342C20.2309 15.2876 20.3191 14.8247 20.4955 13.8988L21.8191 6.94969C21.8812 6.62381 21.9122 6.46087 21.8672 6.3335C21.8278 6.22177 21.7499 6.12768 21.6475 6.06802C21.5308 6 21.365 6 21.0332 6H4.57143ZM10 21C10 21.5523 9.55228 22 9 22C8.44772 22 8 21.5523 8 21C8 20.4477 8.44772 20 9 20C9.55228 20 10 20.4477 10 21ZM18 21C18 21.5523 17.5523 22 17 22C16.4477 22 16 21.5523 16 21C16 20.4477 16.4477 20 17 20C17.5523 20 18 20.4477 18 21Z"/></symbol>
+  <symbol id="m-star" viewBox="0 0 24 24"><path d="M8.49431 8.32053L3.60304 9.03546C3.08797 9.11075 2.83044 9.14839 2.71125 9.27419C2.60755 9.38365 2.55879 9.53405 2.57853 9.68353C2.60121 9.85533 2.78766 10.0369 3.16056 10.4001L6.69859 13.8462C6.80888 13.9536 6.86402 14.0073 6.89961 14.0712C6.93111 14.1278 6.95132 14.19 6.95912 14.2543C6.96793 14.3269 6.95491 14.4027 6.92889 14.5545L6.09407 19.4219C6.00603 19.9352 5.962 20.1919 6.04474 20.3443C6.11672 20.4768 6.24468 20.5697 6.39297 20.5972C6.56341 20.6288 6.79392 20.5076 7.25492 20.2652L11.6277 17.9656C11.7639 17.8939 11.832 17.8581 11.9038 17.844C11.9673 17.8316 12.0327 17.8316 12.0962 17.844C12.168 17.8581 12.2361 17.8939 12.3724 17.9656L16.7451 20.2652C17.2061 20.5076 17.4366 20.6288 17.6071 20.5972C17.7554 20.5697 17.8833 20.4768 17.9553 20.3443C18.038 20.1919 17.994 19.9352 17.906 19.4219L17.0711 14.5545C17.0451 14.4027 17.0321 14.3269 17.0409 14.2543C17.0487 14.19 17.0689 14.1278 17.1004 14.0712C17.136 14.0073 17.1912 13.9536 17.3014 13.8462L20.8395 10.4001C21.2124 10.0369 21.3988 9.85533 21.4215 9.68353C21.4412 9.53405 21.3925 9.38365 21.2888 9.27419C21.1696 9.14839 20.9121 9.11075 20.397 9.03546L15.5057 8.32053C15.3536 8.2983 15.2776 8.28718 15.2113 8.25638C15.1527 8.22911 15.0999 8.19071 15.0558 8.14333C15.0061 8.08982 14.9721 8.02089 14.9041 7.88304L12.7174 3.45307C12.4869 2.98613 12.3717 2.75266 12.2152 2.67807C12.0791 2.61317 11.9209 2.61317 11.7848 2.67807C11.6284 2.75266 11.5131 2.98613 11.2827 3.45307L9.09597 7.88304C9.02793 8.02089 8.99391 8.08982 8.94419 8.14333C8.90016 8.19071 8.84736 8.22911 8.78872 8.25638C8.72248 8.28718 8.64642 8.2983 8.49431 8.32053Z"/></symbol>
+  <symbol id="m-pin" viewBox="0 0 24 24"><path d="M15 10C15 11.6569 13.6569 13 12 13C10.3431 13 9 11.6569 9 10C9 8.34315 10.3431 7 12 7C13.6569 7 15 8.34315 15 10ZM20 10C20 14.4183 16 18 12 22C8 18 4 14.4183 4 10C4 5.58172 7.58172 2 12 2C16.4183 2 20 5.58172 20 10Z"/></symbol>
+  <symbol id="m-list" viewBox="0 0 24 24"><path d="M4 10.5V6.8C4 5.11984 4 4.27976 4.32698 3.63803C4.6146 3.07354 5.07354 2.6146 5.63803 2.32698C6.27976 2 7.11984 2 8.8 2H15.2C16.8802 2 17.7202 2 18.362 2.32698C18.9265 2.6146 19.3854 3.07354 19.673 3.63803C20 4.27976 20 5.11984 20 6.8V17.2C20 18.8802 20 19.7202 19.673 20.362C19.3854 20.9265 18.9265 21.3854 18.362 21.673C17.7202 22 16.8802 22 15.2 22H12M10 11H16M14 15H16M8 7H16M6 21V15M9 18H3"/></symbol>
+  <symbol id="m-bell" viewBox="0 0 24 24"><path d="M14.9997 19C14.9997 20.6569 13.6566 22 11.9997 22C10.3429 22 8.99972 20.6569 8.99972 19M13.7962 6.23856C14.2317 5.78864 14.4997 5.17562 14.4997 4.5C14.4997 3.11929 13.3804 2 11.9997 2C10.619 2 9.49972 3.11929 9.49972 4.5C9.49972 5.17562 9.76772 5.78864 10.2032 6.23856M17.9997 11.2C17.9997 9.82087 17.3676 8.49823 16.2424 7.52304C15.1171 6.54786 13.591 6 11.9997 6C10.4084 6 8.8823 6.54786 7.75708 7.52304C6.63186 8.49823 5.99972 9.82087 5.99972 11.2C5.99972 13.4818 5.43385 15.1506 4.72778 16.3447C3.92306 17.7056 3.5207 18.3861 3.53659 18.5486C3.55476 18.7346 3.58824 18.7933 3.73906 18.9036C3.87089 19 4.53323 19 5.85791 19H18.1415C19.4662 19 20.1286 19 20.2604 18.9036C20.4112 18.7933 20.4447 18.7346 20.4629 18.5486C20.4787 18.3861 20.0764 17.7056 19.2717 16.3447C18.5656 15.1506 17.9997 13.4818 17.9997 11.2Z"/></symbol>
+  <symbol id="m-scan" viewBox="0 0 24 24"><path d="M3 8V5a2 2 0 0 1 2-2h3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3M7.5 8v8M10.5 8v8M13.5 8v8M16.5 8v8"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-drag" viewBox="0 0 24 24"><path d="m9 7-5 5 5 5M15 7l5 5-5 5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><path d="M15 8h.01M6 4h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM4 16l4.5-4.5 5 5M13 16l2.5-2.5L20 18"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M5 20v-7M12 20V4M19 20V9"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M17 7 7 17M8 7h9v9"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M3 12h1m8-9v1m8 8h1M5.6 5.6l.7.7m12.1-.7-.7.7M9 16a5 5 0 1 1 6 0 3.5 3.5 0 0 0-1 3 2 2 0 0 1-4 0 3.5 3.5 0 0 0-1-3M9.7 17h4.6"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><path d="M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M21 21l-6-6"/></symbol>
+  <symbol id="i-components" viewBox="0 0 24 24"><path d="m3 12 3 3 3-3-3-3-3 3M15 12l3 3 3-3-3-3-3 3M9 6l3 3 3-3-3-3-3 3M9 18l3 3 3-3-3-3-3 3"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M5 7a4 4 0 1 0 8 0 4 4 0 1 0-8 0M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2M16 3.13a4 4 0 0 1 0 7.75M21 21v-2a4 4 0 0 0-3-3.85"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3h.4a7.5 7.5 0 0 0 7.9 12.4A9 9 0 1 1 12 3z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><path d="M8 12a4 4 0 1 0 8 0 4 4 0 1 0-8 0M3 12h1m8-9v1m8 8h1m-9 8v1M5.6 5.6l.7.7m12.1-.7-.7.7m0 11.4.7.7m-12.1-.7-.7.7"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 7l9 6 9-6"/></symbol>
+  <symbol id="i-telegram" viewBox="0 0 24 24"><path d="m15 10-4 4 6 6 4-16-18 7 4 2 2 6 3-4"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 1 0-4 0M3 7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3v4a1 1 0 0 0 1 1h4M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2zM9 13h6M9 17h6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M18 13l-6 6-6-6"/></symbol>
+  <symbol id="i-cards" viewBox="0 0 24 24"><path d="M5 4h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zM15 4h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zM5 14h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1zM15 14h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1z"/></symbol>
+  <symbol id="i-smile" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0M9 10h.01M15 10h.01M9.5 15a3.5 3.5 0 0 0 5 0"/></symbol>
+  <symbol id="i-person" viewBox="0 0 24 24"><path d="M8 7a4 4 0 1 0 8 0 4 4 0 0 0-8 0M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+</svg>
+
+<div class="backdrop" aria-hidden="true"><canvas data-waves="page"></canvas></div>
+
+<div class="window">
+
+  <aside class="sidebar" id="sidebar" aria-label="Меню">
+    <div class="sidebar__top">
+      <a class="me" href="index.html"><img src="img/avatar.webp" width="44" height="44" alt=""><span>Александра Сердцова<small>Алматы, Казахстан</small></span></a>
+      <nav class="menu" aria-label="Разделы">
+        <p class="menu__label">Контент</p>
+        <a href="index.html#top"><svg class="icon"><use href="#i-smile"/></svg><span>Хэллоооу</span></a>
+        <a class="is-here" href="index.html#projects"><svg class="icon"><use href="#i-cards"/></svg><span>Проекты</span></a>
+        <a href="index.html#about"><svg class="icon"><use href="#i-person"/></svg><span>Обо мне</span></a>
+      </nav>
+      <nav class="menu" aria-label="Разделы проекта">
+        <p class="menu__label">Magnum Club</p>
+        <a href="#top"><svg class="icon"><use href="#i-file"/></svg><span>Обзор</span></a>
+        <a href="#redesign"><svg class="icon"><use href="#i-components"/></svg><span>Было и стало</span></a>
+        <a href="#map"><svg class="icon"><use href="#i-map"/></svg><span>Карта приложения</span></a>
+        <a href="#trip"><svg class="icon"><use href="#i-next"/></svg><span>Путь покупателя</span></a>
+        <a href="#role"><svg class="icon"><use href="#i-users"/></svg><span>Мой вклад</span></a>
+        <a href="#kit"><svg class="icon"><use href="#i-cards"/></svg><span>UI Kit</span></a>
+        <a href="#visual"><svg class="icon"><use href="#i-image"/></svg><span>Акции</span></a>
+        <i class="menu__mark" aria-hidden="true"></i>
+      </nav>
+    </div>
+    <div class="sidebar__bottom">
+    <div class="switches switches--menu">
+      <button type="button" class="switch" role="switch" aria-checked="false" aria-label="Английский язык" data-switch="lang" data-soon="Английская версия скоро появится">
+        <span class="switch__off">RU</span><span class="switch__on">EN</span><i class="switch__knob"></i>
+      </button>
+      <button type="button" class="switch" role="switch" aria-checked="false" aria-label="Светлая тема" data-switch="theme" data-soon="Светлая тема скоро появится">
+        <svg class="icon switch__off"><use href="#i-moon"/></svg><svg class="icon switch__on"><use href="#i-sun"/></svg><i class="switch__knob"></i>
+      </button>
+    </div>
+    <div class="contacts">
+      <a href="mailto:serdtsova.98@gmail.com" class="pill pill--email" data-link="email"><svg class="icon"><use href="#i-mail"/></svg><span>Почта</span></a>
+      <a href="https://t.me/serdtsova" target="_blank" rel="noopener" class="pill pill--telegram" data-link="telegram"><svg class="icon"><use href="#i-telegram"/></svg><span>Telegram</span></a>
+      <a href="https://www.linkedin.com/in/serdtsovaalex/" target="_blank" rel="noopener" class="pill pill--linkedin" data-link="linkedin"><svg class="icon"><use href="#i-linkedin"/></svg><span>LinkedIn</span></a>
+      <button type="button" class="pill pill--resume" data-link="resume"><svg class="icon"><use href="#i-file"/></svg><span>Резюме</span></button>
+    </div>
+    </div>
+  </aside>
+  <div class="scrim" data-close-menu></div>
+
+  <header class="topbar">
+    <a class="topbar__who" href="index.html"><img src="img/avatar.webp" width="40" height="40" alt=""><span>Александра Сердцова</span></a>
+    <div class="switches">
+      <button type="button" class="switch" role="switch" aria-checked="false" aria-label="Английский язык" data-switch="lang" data-soon="Английская версия скоро появится">
+        <span class="switch__off">RU</span><span class="switch__on">EN</span><i class="switch__knob"></i>
+      </button>
+      <button type="button" class="switch" role="switch" aria-checked="false" aria-label="Светлая тема" data-switch="theme" data-soon="Светлая тема скоро появится">
+        <svg class="icon switch__off"><use href="#i-moon"/></svg><svg class="icon switch__on"><use href="#i-sun"/></svg><i class="switch__knob"></i>
+      </button>
+    </div>
+    <button type="button" class="cat" aria-label="Погладить котика">
+      <span class="cat__in" aria-hidden="true"><span class="cat__body">
+        <img src="img/cat-body.webp" width="236" height="232" alt="">
+        <svg viewBox="0 0 236 232"><g class="cat__look"><g class="cat__eyes"><ellipse cx="83.5" cy="130" rx="15.5" ry="30"/><ellipse cx="139.5" cy="130" rx="16" ry="30"/></g><path class="cat__joy" d="M66 138q17.5-26 35 0M122 138q17.5-26 35 0"/></g></svg>
+      </span></span>
+      <span class="cat__say" role="status"></span>
+    </button>
+    <button type="button" class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="sidebar">
+      <svg class="icon burger__open"><use href="#i-menu"/></svg><svg class="icon burger__close"><use href="#i-close"/></svg>
+    </button>
+  </header>
+
+  <main class="content" id="content" tabindex="-1">
+    <div class="content__inner case magnum" id="top">
+
+      <section class="cover" aria-labelledby="hello">
+        <a class="pill cover__back" href="index.html#projects"><svg class="icon"><use href="#i-back"/></svg><span>Все проекты</span></a>
+        <div class="cover__text">
+          <h1 id="hello">Magnum Club</h1>
+          <p class="cover__lead">Приложение клуба Magnum: карта, скидки, бонусы и&nbsp;купоны в&nbsp;одном месте</p>
+          <dl class="cover__meta">
+            <div><dt>Роль</dt><dd>UX/UI-дизайнер</dd></div>
+            <div><dt>Период</dt><dd>2021–2023</dd></div>
+            <div><dt>Компания</dt><dd>Magnum Cash &amp; Carry, Казахстан</dd></div>
+          </dl>
+        </div>
+        <div class="cover__scene" aria-hidden="true">
+          <img class="device" style="--l:6%;--t:11%" src="img/magnum/welcome.webp" alt="">
+          <img class="device" style="--l:49%;--t:2%" src="img/magnum/home-after.webp" alt="">
+          <img class="float" style="--l:-13%;--t:64%;--w:21%;--r:-8deg;--n:0" src="img/magnum/donut.webp" alt="">
+          <img class="float" style="--l:25%;--t:1%;--w:21%;--r:-7deg;--n:1" src="img/magnum/k-off.webp" alt="">
+          <img class="float" style="--l:80%;--t:58%;--w:21%;--r:6deg;--n:2" src="img/magnum/k-price.webp" alt="">
+        </div>
+      </section>
+
+      <ul class="stats stats--rate" aria-label="Результаты на&nbsp;2023 год">
+        <li class="tile"><b class="num"><span data-count="16" data-before="+" data-after="%">+16%</span></b><p>активных пользователей в&nbsp;месяц</p></li>
+        <li class="tile"><b class="num"><span data-count="226" data-before="+" data-after=" тыс.">+226 тыс.</span></b><p>участников клуба к&nbsp;2023 году</p></li>
+        <li class="tile"><b class="num"><s>3,3</s><i aria-hidden="true">→</i><span data-count="4.6" data-from="3.3">4,6</span></b><p>оценка в&nbsp;Google Play</p></li>
+        <li class="tile"><b class="num"><s>2,7</s><i aria-hidden="true">→</i><span data-count="3.2" data-from="2.7">3,2</span></b><p>оценка в&nbsp;App Store</p></li>
+      </ul>
+
+      <section class="duo" id="task" aria-labelledby="task-title">
+        <div class="head"><h2 id="task-title">Возродить приложение клуба</h2></div>
+        <div class="duo__text show">
+          <p>Magnum&nbsp;– одна из&nbsp;крупнейших розничных сетей Казахстана: 186 торговых комплексов в&nbsp;12 городах. Приложение клуба нужно было возродить и&nbsp;перевести на&nbsp;новый брендинг компании: новый логотип, цвета и&nbsp;стиль. Я&nbsp;сделала редизайн, доработала то, что уже было, и&nbsp;добавила новые функции.</p>
+          <ul class="facts" aria-label="Исследование">
+            <li><b>Полевые опросы</b><span>в&nbsp;самих супермаркетах</span></li>
+            <li><b>Небольшие исследования</b><span>с&nbsp;покупателями</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section aria-labelledby="steps-title">
+        <div class="head"><h2 id="steps-title">Этапы работы</h2></div>
+        <ol class="steps">
+          <li class="tile show"><div class="art art--ask" aria-hidden="true"><b><svg class="icon"><use href="#m-scan"/></svg>Карта</b><b><svg class="icon"><use href="#m-tag"/></svg>Скидки</b><b><svg class="icon"><use href="#m-sale"/></svg>Цены</b><b><svg class="icon"><use href="#m-star"/></svg>Бонусы</b></div><h3><i aria-hidden="true">1</i>Исследование</h3><p>Потребности покупателей, функциональный анализ, состав первой версии</p></li>
+          <li class="tile show"><div class="art art--wire" aria-hidden="true"><i class="w w--code"></i><i class="w w--card"></i><i class="w w--disc"></i></div><h3><i aria-hidden="true">2</i>Прототип</h3><p>Черновой дизайн, интерактивный прототип, проверка на&nbsp;пользователях, правки</p></li>
+          <li class="tile show"><div class="art art--ui" aria-hidden="true"><i class="w w--code"></i><i class="w w--card"></i><i class="w w--disc"></i><img src="img/magnum/home-body.webp" width="750" height="4964" loading="lazy" alt=""></div><h3><i aria-hidden="true">3</i>UX/UI-дизайн</h3><p>Концепция, все страницы приложения, UI Kit, финальные макеты</p></li>
+          <li class="tile show"><div class="art art--test" aria-hidden="true"><img src="img/magnum/home-body.webp" width="750" height="4964" loading="lazy" alt=""><i class="tap"></i><i class="ok"><svg class="icon"><use href="#i-ok"/></svg></i></div><h3><i aria-hidden="true">4</i>Тестирование</h3><p>Проверка на&nbsp;пользователях, анализ результата, следующие шаги</p></li>
+        </ol>
+      </section>
+
+      <section class="duel app" id="redesign" aria-labelledby="redesign-title">
+        <div class="duel__text">
+          <div class="head">
+            <h2 id="redesign-title">Было и&nbsp;стало</h2>
+            <p class="sub">Новая структура, навигация и&nbsp;внешний вид в&nbsp;новом брендинге Magnum. Потяните границу, чтобы сравнить. Главную можно листать и&nbsp;нажимать</p>
+          </div>
+        </div>
+        <div class="duel__mid show">
+          <div class="seg" role="group" aria-label="Экран">
+            <button type="button" data-shot="home" aria-pressed="true">Главная</button><button type="button" data-shot="price" aria-pressed="false">Проверка цены</button><button type="button" data-shot="map" aria-pressed="false">Магазины</button>
+          </div>
+          <div class="duel__stage">
+            <div class="app__phone duel__phone cut" role="group" aria-label="Живой прототип приложения Magnum Club">
+              <div class="device app__device">
+                <div class="app__page is-open" data-page="home">
+                  <div class="app__scroll" tabindex="0" aria-label="Главный экран, листается вниз">
+                    <img src="img/magnum/home-body.webp" width="750" height="4964" alt="Штрихкод и&nbsp;карта клуба, скидки любимого магазина, истории, купоны, списки покупок, мои покупки, клубы, каталог скидок и&nbsp;акции">
+                    <button type="button" class="app__spot" data-go="sale" aria-label="Скидки в&nbsp;моём Magnum" style="--l:20;--t:361;--w:335;--h:70"></button>
+                  </div>
+                  <img class="app__head" src="img/magnum/home-head.webp" alt="">
+                </div>
+                <div class="app__page" data-page="sale" inert>
+                  <div class="app__scroll" tabindex="0" aria-label="Скидки, листается вниз"><img src="img/magnum/sale-body.webp" width="750" height="3842" loading="lazy" alt="Каталог скидок по&nbsp;категориям: фрукты и&nbsp;овощи, бакалея, мясо"></div>
+                  <img class="app__head" src="img/magnum/sale-head.webp" alt="">
+                  <button type="button" class="app__spot" data-go="home" aria-label="Назад" style="--l:4;--t:46;--w:44;--h:42"></button>
+                </div>
+                <div class="app__page" data-page="promo" inert>
+                  <div class="app__scroll" tabindex="0" aria-label="Акции, листается вниз"><img src="img/magnum/promo-body.webp" width="750" height="2026" loading="lazy" alt="Акции партнёров: Lay’s, Nutella и&nbsp;Pepero"></div>
+                  <img class="app__head" src="img/magnum/promo-head.webp" alt="">
+                  <button type="button" class="app__spot" data-go="home" aria-label="Назад" style="--l:4;--t:46;--w:44;--h:42"></button>
+                </div>
+                <div class="app__page" data-page="me" inert>
+                  <div class="app__scroll" tabindex="0" aria-label="Профиль, листается вниз"><img src="img/magnum/me-body.webp" width="750" height="2014" loading="lazy" alt="Профиль: промокод, оценка приложения, покупки, клубы, купоны, магазины и&nbsp;списки"></div>
+                  <img class="app__head" src="img/magnum/me-head.webp" alt="">
+                </div>
+                <div class="app__tabs" role="group" aria-label="Нижнее меню приложения">
+                  <button type="button" data-go="home" aria-pressed="true"><svg class="icon"><use href="#m-home"/></svg>Главная</button>
+                  <button type="button" data-go="sale" aria-pressed="false"><svg class="icon"><use href="#m-tag"/></svg>Скидки</button>
+                  <button type="button" class="app__price" data-go="scan" aria-pressed="false"><span><svg class="icon"><use href="#m-scan"/></svg></span>Узнать цену</button>
+                  <button type="button" data-go="promo" aria-pressed="false"><svg class="icon"><use href="#m-sale"/></svg>Акции</button>
+                  <button type="button" data-go="me" aria-pressed="false"><svg class="icon"><use href="#m-user"/></svg>Профиль</button>
+                </div>
+                <div class="app__page app__page--scan" data-page="scan" inert>
+                  <img src="img/magnum/scan.webp" width="750" height="1624" loading="lazy" alt="Сканер штрихкода">
+                  <i class="app__ray" aria-hidden="true"></i>
+                  <img class="app__sheet" src="img/magnum/scan-sheet.webp" width="750" height="604" loading="lazy" alt="Яблоко Американка: 299 тг&nbsp;вместо 415 тг, скидка 28%, экономия 116 ₸">
+                  <button type="button" class="app__spot" data-go="home" aria-label="Закрыть сканер" style="--l:16;--t:52;--w:56;--h:56"></button>
+                </div>
+                <div class="app__dim"></div>
+                <i class="live__tap" aria-hidden="true"></i>
+                <img class="duel__before" src="img/magnum/home-before.webp" width="750" height="1624" loading="lazy" alt="Главный экран до&nbsp;редизайна">
+              </div>
+              <img class="app__pop" data-pop="card" style="--t:139" src="img/magnum/card.webp" alt="" aria-hidden="true">
+              <img class="app__pop" data-pop="disc" style="--t:361" src="img/magnum/disc.webp" alt="" aria-hidden="true">
+              <img class="app__pop" data-pop="coupon" style="--t:1040" src="img/magnum/coupon.webp" alt="" aria-hidden="true">
+              <i class="cut__line" aria-hidden="true"></i><i class="cut__grip" aria-hidden="true"><svg class="icon"><use href="#i-drag"/></svg></i><input class="cut__range" type="range" min="0" max="100" value="0" aria-label="Граница между «было» и&nbsp;«стало»">
+            </div>
+            <div class="duel__phone cut" inert>
+              <div class="device">
+                <img class="duel__after" src="img/magnum/price-after.webp" width="750" height="1624" loading="lazy" alt="Проверка цены после редизайна">
+                <img class="duel__before" src="img/magnum/price-before.webp" width="750" height="1624" loading="lazy" alt="Проверка цены до&nbsp;редизайна">
+              </div>
+              <i class="cut__line" aria-hidden="true"></i><i class="cut__grip" aria-hidden="true"><svg class="icon"><use href="#i-drag"/></svg></i><input class="cut__range" type="range" min="0" max="100" value="0" aria-label="Граница между «было» и&nbsp;«стало»">
+            </div>
+          </div>
+        </div>
+        <div class="duel__lists show">
+          <ol data-shot="home">
+            <li><button type="button" class="tile" data-lift="card" aria-pressed="false" data-top="229"><i aria-hidden="true">1</i><span><b>Карта клуба</b><span>Раньше карта стояла под баннером. Теперь штрихкод и&nbsp;бонусы первые, на&nbsp;кассе их&nbsp;не&nbsp;нужно искать</span></span></button></li>
+            <li><button type="button" class="tile" data-lift="disc" aria-pressed="false" data-top="396"><i aria-hidden="true">2</i><span><b>Скидки в&nbsp;моём Magnum</b><span>Новый раздел: покупатель выбирает любимый магазин и&nbsp;видит скидки именно в&nbsp;нём</span></span></button></li>
+            <li><button type="button" class="tile" data-lift="coupon" aria-pressed="false" data-top="1125"><i aria-hidden="true">3</i><span><b>Купоны</b><span>Сразу понятно, какой купон уже активен и&nbsp;до&nbsp;какого числа он&nbsp;действует</span></span></button></li>
+            <li><button type="button" class="tile" data-lift="scan" aria-pressed="false" data-y="92"><i aria-hidden="true">4</i><span><b>Меню внизу</b><span>Раньше часть разделов была только в&nbsp;боковом меню. Теперь пять главных под рукой, а&nbsp;в&nbsp;центре сканер цен</span></span></button></li>
+          </ol>
+          <ol data-shot="price" data-rest="4" inert>
+            <li class="tile" data-y="42"><i aria-hidden="true">1</i><div><h3>Актуальная цена</h3><p>Ценники в&nbsp;магазине не&nbsp;всегда успевают обновить. Сканер сразу покажет точную цену</p></div></li>
+            <li class="tile" data-y="68"><i aria-hidden="true">2</i><div><h3>Старая и&nbsp;новая цена</h3><p>Раньше была только одна цена. Теперь видно размер скидки</p></div></li>
+            <li class="tile" data-y="77"><i aria-hidden="true">3</i><div><h3>Срок скидки</h3><p>Понятно, до&nbsp;какого числа действует цена</p></div></li>
+            <li class="tile" data-y="86"><i aria-hidden="true">4</i><div><h3>Экономия</h3><p>Выгода сразу в&nbsp;тенге, считать самому не&nbsp;нужно</p></div></li>
+          </ol>
+          <ol data-shot="map" inert>
+            <li class="tile" data-y="14"><i aria-hidden="true">1</i><div><h3>Карта или список</h3><p>Можно выбрать, как удобнее искать</p></div></li>
+            <li class="tile" data-y="23"><i aria-hidden="true">2</i><div><h3>Поиск и&nbsp;фильтр</h3><p>Быстрее найти нужный магазин в&nbsp;городе</p></div></li>
+            <li class="tile" data-y="42"><i aria-hidden="true">3</i><div><h3>Цвет для каждого формата магазинов</h3><p>Раньше все метки были одинаковыми</p></div></li>
+            <li class="tile" data-y="67.5"><i aria-hidden="true">4</i><div><h3>Любимый магазин</h3><p>Отмечен сердцем, его сразу видно на&nbsp;карте</p></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="map" aria-labelledby="map-title">
+        <div class="head">
+          <h2 id="map-title">Карта приложения</h2>
+          <p class="sub sub--wide">Как покупатель входит в&nbsp;приложение и&nbsp;что находит в&nbsp;каждом разделе</p>
+        </div>
+        <div class="tile map show" tabindex="0" role="group" aria-label="Схема приложения, на&nbsp;узком экране листается вбок">
+          <div class="map__in">
+            <ol class="map__flow">
+              <li data-to="code">Номер телефона</li>
+              <li id="map-code" data-to="has none">Код из&nbsp;4&nbsp;цифр</li>
+              <li id="map-has" data-to="main">Есть аккаунт</li>
+              <li id="map-none" data-to="card">Нет аккаунта</li>
+              <li id="map-card" data-to="form">Номер карты или&nbsp;новая карта</li>
+              <li id="map-form" data-to="pin">Анкета</li>
+              <li id="map-pin" data-to="main">PIN, Face&nbsp;ID, Touch&nbsp;ID</li>
+              <li id="map-main" class="is-main">Главный экран</li>
+            </ol>
+            <div class="map__tabs">
+              <div><h3><svg class="icon"><use href="#m-home"/></svg>Главная</h3><ul><li>Карта лояльности</li><li>Уведомления</li><li>Опросы</li><li>Истории</li><li>Купоны <em>новое</em></li><li>Список покупок</li><li>Мои покупки</li><li>Каталог скидок</li><li>Акции</li></ul></div>
+              <div><h3><svg class="icon"><use href="#m-tag"/></svg>Скидки</h3><ul><li>Фильтр</li><li>Сортировка</li><li>Любимый магазин <em>новое</em></li></ul></div>
+              <div><h3><svg class="icon"><use href="#m-scan"/></svg>Узнать цену</h3><ul><li>Проверка цены товара</li></ul></div>
+              <div><h3><svg class="icon"><use href="#m-sale"/></svg>Акции</h3><ul><li>Актуальные акции</li><li>Розыгрыши</li></ul></div>
+              <div><h3><svg class="icon"><use href="#m-user"/></svg>Профиль</h3><ul><li>Покупки и&nbsp;бонусы</li><li>Клубы</li><li>Промокоды <em>новое</em></li><li>Купоны <em>новое</em></li><li>Мои магазины</li><li>Уведомления</li><li>Список покупок</li><li>О&nbsp;программе</li><li>Настройки</li></ul></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="trip" aria-labelledby="trip-title">
+        <div class="head">
+          <h2 id="trip-title">Путь покупателя</h2>
+          <p class="sub">От&nbsp;списка покупок до&nbsp;чека и&nbsp;бонусов</p>
+        </div>
+        <ol class="trip show" tabindex="0" aria-label="Пять шагов, листаются вбок">
+          <li><i aria-hidden="true">1</i><b>Дома</b><span>Составляет список покупок</span><img class="device" src="img/magnum/list.webp" width="750" height="1624" loading="lazy" alt="Экран «Мой список»"></li>
+          <li><i aria-hidden="true">2</i><b>Перед выходом</b><span>Смотрит скидки любимого магазина</span><img class="device" src="img/magnum/fav.webp" width="750" height="1624" loading="lazy" alt="Экран «Скидки» с&nbsp;любимым магазином"></li>
+          <li><i aria-hidden="true">3</i><b>У&nbsp;полки</b><span>Узнаёт цену по&nbsp;штрихкоду</span><img class="device" src="img/magnum/price-after.webp" width="750" height="1624" loading="lazy" alt="Экран «Узнать цену»"></li>
+          <li><i aria-hidden="true">4</i><b>На&nbsp;кассе</b><span>Показывает карту клуба</span><img class="device" src="img/magnum/home-after.webp" width="750" height="1624" loading="lazy" alt="Главный экран со&nbsp;штрихкодом карты"></li>
+          <li><i aria-hidden="true">5</i><b>После покупки</b><span>Проверяет чек и&nbsp;бонусы</span><img class="device" src="img/magnum/receipt.webp" width="750" height="1624" loading="lazy" alt="Экран «Детали чека»"></li>
+        </ol>
+      </section>
+
+      <section id="role" aria-labelledby="role-title">
+        <div class="head">
+          <h2 id="role-title">Мой вклад</h2>
+          <p class="sub">От&nbsp;анализа потребностей до&nbsp;прототипов, тестирования и&nbsp;готовых экранов</p>
+        </div>
+        <div class="bento">
+          <article class="tile work" style="--w:112px"><span class="chip">Вход</span><div><h3>Онбординг и&nbsp;авторизация</h3><p>Вход, регистрация и&nbsp;привязка карты</p></div><img src="img/magnum/sticker.webp" alt=""></article>
+          <article class="tile work" style="--w:88px"><span class="chip">Каталог</span><div><h3>Скидки и&nbsp;акции</h3><p>Фильтры, сортировка и&nbsp;предложения любимого магазина</p></div><img src="img/magnum/banana.webp" alt=""></article>
+          <article class="tile work" style="--w:92px"><span class="chip">Программа лояльности</span><div><h3>Бонусы и&nbsp;покупки</h3><p>Баланс, история и&nbsp;подробные чеки</p></div><img src="img/magnum/donut.webp" alt=""></article>
+          <article class="tile work" style="--w:96px"><span class="chip">Выгода</span><div><h3>Купоны и&nbsp;промокоды</h3><p>Активация купонов и&nbsp;бонусы за&nbsp;приглашение друзей</p></div><img src="img/magnum/bag.webp" alt=""></article>
+          <article class="tile work" style="--w:116px"><span class="chip">В&nbsp;магазине</span><div><h3>Прайсчекер и&nbsp;магазины</h3><p>Цена по&nbsp;штрихкоду и&nbsp;поиск магазинов</p></div><img src="img/magnum/map3d.webp" alt=""></article>
+          <article class="tile work" style="--w:124px"><span class="chip">Система</span><div><h3>UI Kit</h3><p>Единые компоненты в&nbsp;фирменном стиле</p></div><img class="work__card" src="img/magnum/card.webp" alt=""></article>
+        </div>
+      </section>
+
+      <section id="kit" aria-labelledby="kit-title">
+        <div class="head">
+          <h2 id="kit-title">UI Kit</h2>
+          <p class="sub sub--wide">На&nbsp;основе нового бренд-дизайна компании</p>
+        </div>
+        <div class="kit">
+          <div class="tile kit__card show"><h3>Карта клуба</h3><img src="img/magnum/card.webp" width="1005" height="540" alt="Карта Magnum Club: 1409 бонусов, +1% с&nbsp;каждой покупки, активный купон"></div>
+          <div class="tile kit__colors show"><h3>Фирменные цвета</h3>
+            <ul>
+              <li style="--c:#f50f64"><b>Розовый</b><span>#F50F64</span></li>
+              <li style="--c:#6e2dc3"><b>Фиолетовый</b><span>#6E2DC3</span></li>
+              <li style="--c:#fce300;--t:#2c2b2b"><b>Жёлтый</b><span>#FCE300</span></li>
+              <li style="--c:#59cbe8;--t:#2c2b2b"><b>Голубой</b><span>#59CBE8</span></li>
+              <li style="--c:#339966"><b>Зелёный</b><span>#339966</span></li>
+            </ul>
+          </div>
+          <div class="tile kit__tags show"><h3>Ценники и&nbsp;наклейки</h3><div>
+            <img src="img/magnum/k-price.webp" style="--w:104px" alt="Ценник: 799 тг&nbsp;вместо 999 тг"><img src="img/magnum/k-off.webp" style="--w:92px" alt="Скидка 20%"><img src="img/magnum/k-draw.webp" style="--w:112px" alt="Розыгрыш"><img src="img/magnum/k-chips.webp" style="--w:86px" alt="Фишки"><img src="img/magnum/k-on.webp" style="--w:122px" alt="Активен"><img src="img/magnum/k-free.webp" style="--w:118px" alt="Доступен"></div></div>
+          <div class="tile kit__icons show"><h3>Иконки</h3><div aria-hidden="true"><svg class="icon"><use href="#m-home"/></svg><svg class="icon"><use href="#m-tag"/></svg><svg class="icon"><use href="#m-sale"/></svg><svg class="icon"><use href="#m-user"/></svg><svg class="icon"><use href="#m-ticket"/></svg><svg class="icon"><use href="#m-cart"/></svg><svg class="icon"><use href="#m-star"/></svg><svg class="icon"><use href="#m-pin"/></svg><svg class="icon"><use href="#m-list"/></svg><svg class="icon"><use href="#m-bell"/></svg></div></div>
+        </div>
+      </section>
+
+      <section id="visual" aria-labelledby="visual-title">
+        <div class="ads">
+          <div class="ads__text">
+            <div class="head"><h2 id="visual-title">Акции с&nbsp;партнёрами</h2></div>
+            <p class="show">Партнёры приходили в&nbsp;Magnum с&nbsp;идеей акции и&nbsp;обычно давали материалы. Я&nbsp;собирала из&nbsp;них баннеры для приложения</p>
+            <ul class="ads__list show">
+              <li><b>Баннеры</b><span>для главной и&nbsp;раздела «Акции»</span></li>
+              <li><b>Истории</b><span>на&nbsp;весь экран</span></li>
+              <li><b>Купоны</b><span>со&nbsp;скидками на&nbsp;товары</span></li>
+            </ul>
+          </div>
+          <div class="ads__side">
+          <div class="gallery show" tabindex="0" role="group" aria-label="Баннеры акций, лента листается вбок">
+            <img class="promo" src="img/magnum/b-lays.webp" alt="Баннер Lay’s: выиграй поездку на&nbsp;концерт">
+            <img class="promo" src="img/magnum/b-whiskas.webp" alt="История Whiskas: кошечкам и&nbsp;собачкам забота с&nbsp;каждой пачки">
+            <img class="promo" src="img/magnum/b-pepero.webp" alt="Баннер Pepero: скажи привет вместе с&nbsp;Pepero">
+            <img class="promo" src="img/magnum/b-coupons.webp" alt="Купоны Coca-Cola и&nbsp;The Spirit of Turkistan">
+            <img class="promo" src="img/magnum/b-knives.webp" alt="Баннер «Острая акция на&nbsp;ножи»">
+            <img class="promo" src="img/magnum/b-nutella.webp" alt="Баннер Nutella: багет за&nbsp;1 тенге">
+            <img class="promo" src="img/magnum/b-pampers.webp" alt="Баннер Pampers: пусть сны станут явны">
+          </div>
+          </div>
+        </div>
+        <button type="button" class="next show" data-next="Pharma Pay">
+        <span class="next__text"><small>Следующий проект</small><b>Pharma Pay</b></span>
+        <span class="next__go" aria-hidden="true"><svg class="icon"><use href="#i-next"/></svg><svg class="icon"><use href="#i-next"/></svg></span>
+      </button>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="waves.js"></script>
+<script src="script.js"></script>
+<script src="case.js"></script>
+<script src="magnum.js"></script>
+</body>
+</html>

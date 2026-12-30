@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 456" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="b" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfbebe"/><stop offset=".5" stop-color="#c9cccd"/><stop offset="1" stop-color="#c6cbcd"/></linearGradient>
+    <filter id="s" x="-60%" y="-60%" width="220%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="26"/></filter>
+    <filter id="m" x="-60%" y="-60%" width="220%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="20"/></filter>
+  </defs>
+  <rect width="440" height="456" fill="url(#b)"/>
+  <g transform="rotate(40 220 160)">
+    <rect x="-90" y="92" width="500" height="146" rx="73" fill="#e2dad8" filter="url(#s)"/>
+    <rect x="60" y="106" width="310" height="122" rx="61" fill="#eeeeed" filter="url(#m)"/>
+  </g>
+  <g transform="rotate(40 90 400)">
+    <rect x="-140" y="336" width="380" height="190" rx="95" fill="#eeeeed" filter="url(#m)"/>
+  </g>
+  <ellipse cx="410" cy="462" rx="86" ry="34" fill="#e8e8e8" filter="url(#m)"/>
+</svg>

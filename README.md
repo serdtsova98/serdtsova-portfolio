@@ -1,2 +1,0 @@
-# serdtsova-portfolio
-Портфолио

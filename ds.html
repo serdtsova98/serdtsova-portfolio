@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Дизайн-система HCB – Александра Сердцова</title>
+<meta name="description" content="Дизайн-система Home Credit Bank: компоненты, описания, правила и сверка с экранами приложения.">
+<meta name="theme-color" content="#07090d">
+<link rel="icon" href="img/cat.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="case.css">
+<link rel="stylesheet" href="ds.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M14.9997 19C14.9997 20.6569 13.6566 22 11.9997 22C10.3429 22 8.99972 20.6569 8.99972 19M13.7962 6.23856C14.2317 5.78864 14.4997 5.17562 14.4997 4.5C14.4997 3.11929 13.3804 2 11.9997 2C10.619 2 9.49972 3.11929 9.49972 4.5C9.49972 5.17562 9.76772 5.78864 10.2032 6.23856M17.9997 11.2C17.9997 9.82087 17.3676 8.49823 16.2424 7.52304C15.1171 6.54786 13.591 6 11.9997 6C10.4084 6 8.8823 6.54786 7.75708 7.52304C6.63186 8.49823 5.99972 9.82087 5.99972 11.2C5.99972 13.4818 5.43385 15.1506 4.72778 16.3447C3.92306 17.7056 3.5207 18.3861 3.53659 18.5486C3.55476 18.7346 3.58824 18.7933 3.73906 18.9036C3.87089 19 4.53323 19 5.85791 19H18.1415C19.4662 19 20.1286 19 20.2604 18.9036C20.4112 18.7933 20.4447 18.7346 20.4629 18.5486C20.4787 18.3861 20.0764 17.7056 19.2717 16.3447C18.5656 15.1506 17.9997 13.4818 17.9997 11.2Z"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-drag" viewBox="0 0 24 24"><path d="m9 7-5 5 5 5M15 7l5 5-5 5"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><path d="M15 8h.01M6 4h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM4 16l4.5-4.5 5 5M13 16l2.5-2.5L20 18"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M5 20v-7M12 20V4M19 20V9"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M17 7 7 17M8 7h9v9"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M3 12h1m8-9v1m8 8h1M5.6 5.6l.7.7m12.1-.7-.7.7M9 16a5 5 0 1 1 6 0 3.5 3.5 0 0 0-1 3 2 2 0 0 1-4 0 3.5 3.5 0 0 0-1-3M9.7 17h4.6"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><path d="M3 10a7 7 0 1 0 14 0 7 7 0 1 0-14 0M21 21l-6-6"/></symbol>
+  <symbol id="i-components" viewBox="0 0 24 24"><path d="m3 12 3 3 3-3-3-3-3 3M15 12l3 3 3-3-3-3-3 3M9 6l3 3 3-3-3-3-3 3M9 18l3 3 3-3-3-3-3 3"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M5 7a4 4 0 1 0 8 0 4 4 0 1 0-8 0M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2M16 3.13a4 4 0 0 1 0 7.75M21 21v-2a4 4 0 0 0-3-3.85"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3h.4a7.5 7.5 0 0 0 7.9 12.4A9 9 0 1 1 12 3z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><path d="M8 12a4 4 0 1 0 8 0 4 4 0 1 0-8 0M3 12h1m8-9v1m8 8h1m-9 8v1M5.6 5.6l.7.7m12.1-.7-.7.7m0 11.4.7.7m-12.1-.7-.7.7"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 7l9 6 9-6"/></symbol>
+  <symbol id="i-telegram" viewBox="0 0 24 24"><path d="m15 10-4 4 6 6 4-16-18 7 4 2 2 6 3-4"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 1 0-4 0M3 7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3v4a1 1 0 0 0 1 1h4M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2zM9 13h6M9 17h6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M18 13l-6 6-6-6"/></symbol>
+  <symbol id="i-cards" viewBox="0 0 24 24"><path d="M5 4h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zM15 4h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zM5 14h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1zM15 14h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1z"/></symbol>
+  <symbol id="i-smile" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0M9 10h.01M15 10h.01M9.5 15a3.5 3.5 0 0 0 5 0"/></symbol>
+  <symbol id="i-person" viewBox="0 0 24 24"><path d="M8 7a4 4 0 1 0 8 0 4 4 0 0 0-8 0M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+</svg>
+
+<div class="backdrop" aria-hidden="true"><canvas data-waves="page"></canvas></div>
+
+<div class="window">
+
+  <aside class="sidebar" id="sidebar" aria-label="Меню">
+    <div class="sidebar__top">
+      <a class="me" href="index.html"><img src="img/avatar.webp" width="44" height="44" alt=""><span>Александра Сердцова<small>Алматы, Казахстан</small></span></a>
+      <nav class="menu" aria-label="Разделы">
+        <p class="menu__label">Контент</p>
+        <a href="index.html#top"><svg class="icon"><use href="#i-smile"/></svg><span>Хэллоооу</span></a>
+        <a class="is-here" href="index.html#projects"><svg class="icon"><use href="#i-cards"/></svg><span>Проекты</span></a>
+        <a href="index.html#about"><svg class="icon"><use href="#i-person"/></svg><span>Обо мне</span></a>
+      </nav>
+      <nav class="menu" aria-label="Разделы проекта">
+        <p class="menu__label">Дизайн-система HCB</p>
+        <a href="#top"><svg class="icon"><use href="#i-file"/></svg><span>Обзор</span></a>
+        <a href="#work"><svg class="icon"><use href="#i-users"/></svg><span>Что я делаю</span></a>
+        <a href="#system"><svg class="icon"><use href="#i-components"/></svg><span>Как устроена</span></a>
+        <a href="#check"><svg class="icon"><use href="#i-search"/></svg><span>Сверка с экранами</span></a>
+        <a href="#code"><svg class="icon"><use href="#i-code"/></svg><span>Хранение кодом</span></a>
+        <i class="menu__mark" aria-hidden="true"></i>
+      </nav>
+    </div>
+    <div class="sidebar__bottom">
+    <div class="switches switches--menu">
+      <button type="button" class="switch" role="switch" aria-checked="false" aria-label="Английский язык" data-switch="lang" data-soon="Английская версия скоро появится">
+        <span class="switch__off">RU</span><span class="switch__on">EN</span><i class="switch__knob"></i>
+      </button>
+      <button type="button" class="switch" role="switch" aria-checked="false" aria-label="Светлая тема" data-switch="theme" data-soon="Светлая тема скоро появится">
+        <svg class="icon switch__off"><use href="#i-moon"/></svg><svg class="icon switch__on"><use href="#i-sun"/></svg><i class="switch__knob"></i>
+      </button>
+    </div>
+    <div class="contacts">
+      <a href="mailto:serdtsova.98@gmail.com" class="pill pill--email" data-link="email"><svg class="icon"><use href="#i-mail"/></svg><span>Почта</span></a>
+      <a href="https://t.me/serdtsova" target="_blank" rel="noopener" class="pill pill--telegram" data-link="telegram"><svg class="icon"><use href="#i-telegram"/></svg><span>Telegram</span></a>
+      <a href="https://www.linkedin.com/in/serdtsovaalex/" target="_blank" rel="noopener" class="pill pill--linkedin" data-link="linkedin"><svg class="icon"><use href="#i-linkedin"/></svg><span>LinkedIn</span></a>
+      <button type="button" class="pill pill--resume" data-link="resume"><svg class="icon"><use href="#i-file"/></svg><span>Резюме</span></button>
+    </div>
+    </div>
+  </aside>
+  <div class="scrim" data-close-menu></div>
+
+  <header class="topbar">
+    <a class="topbar__who" href="index.html"><img src="img/avatar.webp" width="40" height="40" alt=""><span>Александра Сердцова</span></a>
+    <div class="switches">
+      <button type="button" class="switch" role="switch" aria-checked="false" aria-label="Английский язык" data-switch="lang" data-soon="Английская версия скоро появится">
+        <span class="switch__off">RU</span><span class="switch__on">EN</span><i class="switch__knob"></i>
+      </button>
+      <button type="button" class="switch" role="switch" aria-checked="false" aria-label="Светлая тема" data-switch="theme" data-soon="Светлая тема скоро появится">
+        <svg class="icon switch__off"><use href="#i-moon"/></svg><svg class="icon switch__on"><use href="#i-sun"/></svg><i class="switch__knob"></i>
+      </button>
+    </div>
+    <button type="button" class="cat" aria-label="Погладить котика">
+      <span class="cat__in" aria-hidden="true"><span class="cat__body">
+        <img src="img/cat-body.webp" width="236" height="232" alt="">
+        <svg viewBox="0 0 236 232"><g class="cat__look"><g class="cat__eyes"><ellipse cx="83.5" cy="130" rx="15.5" ry="30"/><ellipse cx="139.5" cy="130" rx="16" ry="30"/></g><path class="cat__joy" d="M66 138q17.5-26 35 0M122 138q17.5-26 35 0"/></g></svg>
+      </span></span>
+      <span class="cat__say" role="status"></span>
+    </button>
+    <button type="button" class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="sidebar">
+      <svg class="icon burger__open"><use href="#i-menu"/></svg><svg class="icon burger__close"><use href="#i-close"/></svg>
+    </button>
+  </header>
+
+  <main class="content" id="content" tabindex="-1">
+    <div class="content__inner case ds" id="top">
+
+      <section class="cover" aria-labelledby="hello">
+        <a class="pill cover__back" href="index.html#projects"><svg class="icon"><use href="#i-back"/></svg><span>Все проекты</span></a>
+        <div class="cover__text">
+          <h1 id="hello">Дизайн-система HCB</h1>
+          <p class="cover__lead">Компоненты, описания и&nbsp;правила для&nbsp;приложений банка</p>
+          <dl class="cover__meta">
+            <div><dt>Роль</dt><dd>Продуктовый дизайнер</dd></div>
+            <div><dt>Компания</dt><dd>Home Credit Bank Kazakhstan</dd></div>
+          </dl>
+        </div>
+        <div class="cover__scene" aria-hidden="true"><span class="kit" aria-hidden="true"><span class="kit__tile kit__colors" style="--r:-2deg"><i style="--c:#fbdee2;--n:0"></i><i style="--c:#f6bdc7;--n:1"></i><i style="--c:#ef929c;--n:2"></i><i style="--c:#ea7182;--n:3"></i><i style="--c:#e44156;--n:4"></i><i style="--c:#cd0823;--n:5"></i><i style="--c:#95071b;--n:6"></i><i style="--c:#6c0315;--n:7"></i><i style="--c:#d6eaf5;--n:1"></i><i style="--c:#add5ed;--n:2"></i><i style="--c:#7cb9e0;--n:3"></i><i style="--c:#57a5dc;--n:4"></i><i style="--c:#2a8cd3;--n:5"></i><i style="--c:#0071bd;--n:6"></i><i style="--c:#00518a;--n:7"></i><i style="--c:#023a60;--n:8"></i><i style="--c:#d6efd0;--n:2"></i><i style="--c:#aedea5;--n:3"></i><i style="--c:#73c967;--n:4"></i><i style="--c:#4eb83b;--n:5"></i><i style="--c:#2ea01b;--n:6"></i><i style="--c:#278317;--n:7"></i><i style="--c:#185f0d;--n:8"></i><i style="--c:#134309;--n:9"></i><i style="--c:#f9e3c3;--n:3"></i><i style="--c:#f4c683;--n:4"></i><i style="--c:#ed9d30;--n:5"></i><i style="--c:#e18202;--n:6"></i><i style="--c:#c06f02;--n:7"></i><i style="--c:#9e5b00;--n:8"></i><i style="--c:#724101;--n:9"></i><i style="--c:#522d02;--n:10"></i></span><span class="kit__tile kit__tile--dark kit__switch" style="--r:4deg"><i></i></span><span class="kit__tile kit__tile--dark kit__add" style="--r:-4deg"><svg viewBox="0 0 16 16"><path d="M8 1v14M1 8h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="kit__tile kit__form" style="--r:2deg"><img src="img/ds/button.svg" alt=""><i></i></span><span class="kit__tile kit__bar" style="--r:0deg"><img src="img/ds/tabbar.svg" alt=""></span></span></div>
+      </section>
+
+      <section id="work" aria-labelledby="work-title">
+        <div class="head">
+          <h2 id="work-title">Что я делаю</h2>
+          <p class="sub">Чтобы экран можно было собрать из&nbsp;готового и&nbsp;не&nbsp;гадать, как&nbsp;правильно</p>
+        </div>
+        <div class="trio">
+          <article class="tile show">
+            <div class="pic pic--states" aria-hidden="true"><b>Продолжить</b><b class="is-press">Продолжить</b><b class="is-wait"><i></i></b><b class="is-off">Продолжить</b></div>
+            <h3>Компоненты</h3>
+            <p>Собираю в&nbsp;Figma со&nbsp;всеми размерами и&nbsp;состояниями</p>
+          </article>
+          <article class="tile show">
+            <div class="pic pic--parts" aria-hidden="true"><span class="note"><i class="note__dot"><svg class="icon"><use href="#i-bell"/></svg></i><span><b>Заголовок</b><small>Короткое пояснение</small></span><svg class="icon note__x"><use href="#i-close"/></svg></span><em style="--x:17%">Иконка</em><em style="--x:50%">Текст</em><em style="--x:84%">Действие</em></div>
+            <h3>Описания</h3>
+            <p>Объясняю, из&nbsp;чего состоит компонент и&nbsp;когда его&nbsp;брать</p>
+          </article>
+          <article class="tile show">
+            <div class="pic pic--rules" aria-hidden="true"><span><b>Сохранить</b><b class="is-quiet">Отменить</b><em><svg class="icon"><use href="#i-ok"/></svg>Можно</em></span><span class="is-bad"><b>Сохранить</b><b>Отменить</b><em><svg class="icon"><use href="#i-close"/></svg>Нельзя</em></span></div>
+            <h3>Правила</h3>
+            <p>Показываю на&nbsp;примерах, как&nbsp;можно и&nbsp;как&nbsp;нельзя</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="skin" id="system" data-brand="retail" data-theme="light" data-tone="base" aria-labelledby="system-title">
+        <div class="head">
+          <h2 id="system-title">Компонент один, а&nbsp;вид у&nbsp;него разный</h2>
+          <p class="sub">Это пример на&nbsp;кнопке из&nbsp;дизайн-системы. Она работает в&nbsp;ритейл-приложении Home&nbsp;Credit&nbsp;Bank и&nbsp;в&nbsp;HCB&nbsp;Business</p>
+        </div>
+        <div class="skin__bar">
+          <div class="skin__set"><span id="skin-brand">Приложение</span>
+            <div class="seg" role="group" aria-labelledby="skin-brand"><button type="button" data-brand="retail" aria-pressed="true">Ритейл</button><button type="button" data-brand="business" aria-pressed="false">Бизнес</button></div>
+          </div>
+          <div class="skin__set skin__set--tone"><span id="skin-tone">Уровень клиента</span>
+            <div class="seg" role="group" aria-labelledby="skin-tone"><button type="button" data-tone="base" aria-pressed="true">Обычный</button><button type="button" data-tone="prime" aria-pressed="false">Prime</button><button type="button" data-tone="prestige" aria-pressed="false">Prestige</button></div>
+          </div>
+          <div class="skin__set"><span id="skin-theme">Тема</span>
+            <div class="seg" role="group" aria-labelledby="skin-theme"><button type="button" data-theme="light" aria-pressed="true">Светлая</button><button type="button" data-theme="dark" aria-pressed="false">Тёмная</button></div>
+          </div>
+          <p class="skin__set skin__now"><span>Акцент</span><b><i></i><span data-name>Графит</span></b></p>
+        </div>
+        <div class="lab show">
+          <div class="lab__view">
+            <div class="lab__stage"><button type="button" class="key" data-size="l"><svg class="icon" data-icon="leading" hidden><use href="#i-plus"/></svg><i class="key__wait" hidden></i><span>Продолжить</span><svg class="icon" data-icon="trailing" hidden><use href="#i-next"/></svg></button></div>
+            <dl class="specs">
+              <div><dt>Фон</dt><dd><i data-dot="bg"></i><code data-out="bg"></code></dd></div>
+              <div><dt>Текст</dt><dd><i data-dot="fg"></i><code data-out="fg"></code></dd></div>
+              <div><dt>Высота</dt><dd><code data-out="height"></code></dd></div>
+              <div><dt>Скругление</dt><dd><code>full</code></dd></div>
+            </dl>
+          </div>
+          <div class="lab__props">
+            <h3>Свойства</h3>
+              <div class="prop"><p>Вид<code>variant</code></p><div class="seg seg--s" role="group" aria-label="variant"><button type="button" data-prop="variant" data-value="primary" aria-pressed="true">primary</button><button type="button" data-prop="variant" data-value="secondary" aria-pressed="false">secondary</button><button type="button" data-prop="variant" data-value="ghost" aria-pressed="false">ghost</button></div></div>
+              <div class="prop"><p>Цвет<code>color</code></p><div class="seg seg--s" role="group" aria-label="color"><button type="button" data-prop="color" data-value="accent" aria-pressed="true">accent</button><button type="button" data-prop="color" data-value="error" aria-pressed="false">error</button><button type="button" data-prop="color" data-value="success" aria-pressed="false">success</button></div></div>
+              <div class="prop"><p>Размер<code>size</code></p><div class="seg seg--s" role="group" aria-label="size"><button type="button" data-prop="size" data-value="l" aria-pressed="true">l</button><button type="button" data-prop="size" data-value="m" aria-pressed="false">m</button><button type="button" data-prop="size" data-value="s" aria-pressed="false">s</button><button type="button" data-prop="size" data-value="xs" aria-pressed="false">xs</button></div></div>
+              <div class="prop"><p>Состояние<code>state</code></p><div class="seg seg--s" role="group" aria-label="state"><button type="button" data-prop="state" data-value="default" aria-pressed="true">default</button><button type="button" data-prop="state" data-value="pressed" aria-pressed="false">pressed</button><button type="button" data-prop="state" data-value="disabled" aria-pressed="false">disabled</button><button type="button" data-prop="state" data-value="loading" aria-pressed="false">loading</button></div></div>
+              <div class="prop"><p>Иконка<code>icon</code></p><div class="seg seg--s" role="group" aria-label="icon"><button type="button" data-toggle="leading" aria-pressed="false">leading</button><button type="button" data-toggle="trailing" aria-pressed="false">trailing</button></div></div>
+            <p class="lab__rule"><b>Когда брать</b><span data-out="rule" aria-live="polite"></span></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="check" aria-labelledby="check-title">
+        <div class="head">
+          <h2 id="check-title">Каких компонентов не&nbsp;хватает, подсказало само приложение</h2>
+          <p class="sub">Собираем новую дизайн-систему для&nbsp;ритейл- и&nbsp;бизнес-приложения: используем компоненты, которые уже есть, и&nbsp;добавляем те, которых нет</p>
+        </div>
+        <ol class="route">
+          <li class="tile show"><i>1</i><div><h3>Собрала экраны</h3><p>Больше 500 экранов розничного приложения из&nbsp;открытой галереи Screen Gallery</p></div></li>
+          <li class="tile show"><i>2</i><div><h3>Поручила сверку Codex</h3><p>Он&nbsp;нашёл на&nbsp;экранах компоненты и&nbsp;сравнил их&nbsp;с&nbsp;дизайн-системой</p></div></li>
+          <li class="tile show"><i>3</i><div><h3>Получила сводку</h3><p>Три списка, и&nbsp;у&nbsp;каждой находки ссылка на&nbsp;экран, где она встретилась</p></div></li>
+        </ol>
+        <div class="finder">
+          <div class="finder__list">
+            <p class="finder__label">Что оказалось в&nbsp;сводке, на&nbsp;трёх примерах</p>
+            <button type="button" class="find" data-shot="has" aria-pressed="true"><span class="find__mark find__mark--ok"><svg class="icon"><use href="#i-ok"/></svg></span><span><small>Уже есть</small><b>Кнопка</b><span class="more"><span>На&nbsp;экране и&nbsp;в&nbsp;системе одно и&nbsp;то&nbsp;же, все состояния готовы. Берём как есть<em>Так&nbsp;же с&nbsp;полем ввода, чипсами, переключателем</em></span></span></span></button>
+            <button type="button" class="find" data-shot="fix" aria-pressed="false"><span class="find__mark find__mark--fix"><svg class="icon"><use href="#i-components"/></svg></span><span><small>Доработать</small><b>Заголовок блока</b><span class="more"><span>В&nbsp;приложении блок сворачивается, а&nbsp;у&nbsp;компонента нет ни&nbsp;стрелки, ни&nbsp;свёрнутого состояния<em>Так&nbsp;же с&nbsp;вкладками, плиткой, строкой списка</em></span></span></span></button>
+            <button type="button" class="find" data-shot="add" aria-pressed="false"><span class="find__mark find__mark--add"><svg class="icon"><use href="#i-plus"/></svg></span><span><small>Добавить</small><b>Раскрывающийся вопрос</b><span class="more"><span>На&nbsp;экранах встречается, а&nbsp;в&nbsp;системе его нет. Нужен новый компонент с&nbsp;двумя состояниями<em>Так&nbsp;же с&nbsp;вводом ПИН-кода, шагом инструкции</em></span></span></span></button>
+          </div>
+          <div class="finder__stage" data-shot="has">
+            <div class="pair" data-shot="has">
+              <div class="side"><h4>На экране</h4>
+                <div class="bit"><b class="btn">Продолжить</b></div>
+              </div>
+              <div class="side"><h4>В дизайн-системе</h4>
+                <ul class="states">
+                  <li><b class="btn">Продолжить</b><span class="mark"><svg class="icon"><use href="#i-ok"/></svg>Обычная</span></li>
+                  <li><b class="btn is-press">Продолжить</b><span class="mark"><svg class="icon"><use href="#i-ok"/></svg>Нажатая</span></li>
+                  <li><b class="btn is-wait"><i></i></b><span class="mark"><svg class="icon"><use href="#i-ok"/></svg>Загрузка</span></li>
+                  <li><b class="btn is-off">Продолжить</b><span class="mark"><svg class="icon"><use href="#i-ok"/></svg>Недоступная</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="pair" data-shot="fix">
+              <div class="side"><h4>На экране</h4>
+                <div class="bit"><p class="bar"><b>История операций</b><i class="turn"><svg class="icon"><use href="#i-down"/></svg></i></p><div class="fold"><div><p class="op"><i></i><span>Кофейня<small>Кафе</small></span><b>−&nbsp;900&nbsp;₸</b></p></div></div></div>
+              </div>
+              <div class="side"><h4>В дизайн-системе</h4>
+                <ul class="states states--one">
+                  <li><p class="bar bar--card"><b>Заголовок</b></p><span class="mark"><svg class="icon"><use href="#i-ok"/></svg>Название есть</span></li>
+                  <li><p class="bar bar--card"><b>Заголовок</b><i class="slot"><svg class="icon"><use href="#i-down"/></svg></i></p><span class="mark mark--fix"><svg class="icon"><use href="#i-plus"/></svg>Элемент: стрелка</span></li>
+                  <li><p class="bar bar--slot"><b>Заголовок</b><i class="slot is-shut"><svg class="icon"><use href="#i-down"/></svg></i></p><span class="mark mark--fix"><svg class="icon"><use href="#i-plus"/></svg>Состояние: свёрнут</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="pair" data-shot="add">
+              <div class="side"><h4>На экране</h4>
+                <div class="bit"><p class="bar"><b>Как заменить карту?</b><i class="turn"><svg class="icon"><use href="#i-down"/></svg></i></p><div class="fold"><div><p class="answer">Закажите перевыпуск в&nbsp;приложении</p></div></div></div>
+                <div class="bit"><p class="bar"><b>Где найти реквизиты?</b><i class="turn is-shut"><svg class="icon"><use href="#i-down"/></svg></i></p></div>
+              </div>
+              <div class="side"><h4>В дизайн-системе</h4>
+                <ul class="states states--one">
+                  <li><p class="bar bar--slot"><b>Вопрос</b><i class="slot is-shut"><svg class="icon"><use href="#i-down"/></svg></i></p><span class="mark mark--add"><svg class="icon"><use href="#i-plus"/></svg>Состояние: закрыт</span></li>
+                  <li><div class="bar bar--slot bar--tall"><b>Вопрос</b><i class="slot"><svg class="icon"><use href="#i-down"/></svg></i><p>Ответ</p></div><span class="mark mark--add"><svg class="icon"><use href="#i-plus"/></svg>Состояние: раскрыт</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="code" aria-labelledby="code-title">
+        <div class="head">
+          <h2 id="code-title">Цель: дизайн-система, которая хранится кодом</h2>
+          <p class="sub">Один источник для&nbsp;дизайнеров и&nbsp;разработчиков. Поменяли значение в&nbsp;одном месте, и&nbsp;оно доходит и&nbsp;до&nbsp;макетов, и&nbsp;до&nbsp;приложения</p>
+        </div>
+        <div class="git tile show" data-round="16">
+          <div class="git__code">
+            <p class="git__name"><svg class="icon"><use href="#i-code"/></svg>Репозиторий в&nbsp;Git</p>
+            <pre aria-hidden="true"><span>кнопка</span> {
+  фон: <em>акцент</em>
+  высота: <em>52</em>
+  скругление: <em class="git__value" data-value>16</em>
+}</pre>
+            <div class="seg" role="group" aria-label="Скругление кнопки"><button type="button" data-round="8" aria-pressed="false">8</button><button type="button" data-round="16" aria-pressed="true">16</button><button type="button" data-round="26" aria-pressed="false">26</button></div>
+          </div>
+          <div class="git__ends">
+            <div class="end"><h3>Макет в&nbsp;Figma</h3><div class="end__pic end__pic--figma"><b class="btn">Продолжить</b></div></div>
+            <div class="end"><h3>Приложение</h3><div class="end__pic"><b class="btn">Продолжить</b></div></div>
+          </div>
+        </div>
+        <h3 class="why">Зачем это нужно</h3>
+        <ul class="whys">
+          <li class="tile show"><h3>Целостность</h3><p>Компонент одинаковый во&nbsp;всех продуктах банка</p></li>
+          <li class="tile show"><h3>Скорость</h3><p>Экран собирают из&nbsp;готового, а&nbsp;не&nbsp;рисуют заново</p></li>
+          <li class="tile show"><h3>Качество</h3><p>Состояния и&nbsp;ошибки продуманы один раз для&nbsp;всех</p></li>
+        </ul>
+        <a class="next show" href="hcb.html">
+        <span class="next__text"><small>Следующий проект</small><b>HCB Business</b></span>
+        <span class="next__go" aria-hidden="true"><svg class="icon"><use href="#i-next"/></svg><svg class="icon"><use href="#i-next"/></svg></span>
+      </a>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="waves.js"></script>
+<script src="script.js"></script>
+<script src="case.js"></script>
+<script src="ds.js"></script>
+</body>
+</html>
